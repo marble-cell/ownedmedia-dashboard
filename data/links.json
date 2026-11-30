@@ -413,7 +413,15 @@
    "character": "건강봇",
    "media_source": "Social_ahealth_bot",
    "channel": "인스타그램",
-   "clicks": 1,
+   "clicks": 3,
+   "installs": 1
+  },
+  {
+   "date": "2026-11-28",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 21,
    "installs": 0
   },
   {
@@ -421,7 +429,31 @@
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "틱톡",
-   "clicks": 16,
+   "clicks": 25,
+   "installs": 0
+  },
+  {
+   "date": "2026-11-29",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-11-29",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 35,
+   "installs": 1
+  },
+  {
+   "date": "2026-11-29",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 20,
    "installs": 0
   }
  ]
