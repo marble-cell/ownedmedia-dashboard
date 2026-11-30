@@ -821,6 +821,15 @@
   },
   {
    "date": "2026-11-26",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 4901,
+   "total": 91551,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
+  },
+  {
+   "date": "2026-11-26",
    "character": "김태식",
    "platform": "인스타그램",
    "daily": null,
@@ -935,6 +944,15 @@
    "total": 20,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-11-27",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 3466,
+   "total": 95017,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
   },
   {
    "date": "2026-11-27",
@@ -1055,6 +1073,15 @@
   },
   {
    "date": "2026-11-28",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 4443,
+   "total": 99460,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
+  },
+  {
+   "date": "2026-11-28",
    "character": "김태식",
    "platform": "인스타그램",
    "daily": null,
@@ -1157,7 +1184,7 @@
    "character": "건강봇 일본",
    "platform": "인스타그램",
    "daily": null,
-   "total": 10875,
+   "total": 10915,
    "link_taps": 19,
    "source": "Graph API insights 10/28~"
   },
@@ -1175,8 +1202,8 @@
    "character": "김춘자",
    "platform": "인스타그램",
    "daily": null,
-   "total": 19338,
-   "link_taps": 127,
+   "total": 19546,
+   "link_taps": 130,
    "source": "Graph API insights 10/28~"
   },
   {
