@@ -455,6 +455,14 @@
    "channel": "틱톡",
    "clicks": 20,
    "installs": 0
+  },
+  {
+   "date": "2026-11-30",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 4,
+   "installs": 0
   }
  ]
 }
