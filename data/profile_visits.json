@@ -1171,6 +1171,15 @@
    "source": "Graph API insights 10/28~"
   },
   {
+   "date": "2026-11-29",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 2536,
+   "total": 101996,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
+  },
+  {
    "date": "2026-11-30",
    "character": "건강봇 대만",
    "platform": "인스타그램",
@@ -1262,6 +1271,105 @@
   },
   {
    "date": "2026-11-30",
+   "character": "뼈톡 한국",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 4,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "건강봇 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 16,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "건강봇 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 11051,
+   "link_taps": 19,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "건강봇 한국",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 21,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "김춘자",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 20009,
+   "link_taps": 131,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "김태식",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 146,
+   "link_taps": 1,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "뇌해설 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 0,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "뇌해설 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 13,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "뇌해설 한국",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 0,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "뼈톡 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 3,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
+   "character": "뼈톡 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 8,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-01",
    "character": "뼈톡 한국",
    "platform": "인스타그램",
    "daily": null,
