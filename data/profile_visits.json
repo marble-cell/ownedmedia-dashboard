@@ -1391,8 +1391,8 @@
    "character": "건강봇 일본",
    "platform": "인스타그램",
    "daily": null,
-   "total": 11787,
-   "link_taps": 21,
+   "total": 11848,
+   "link_taps": 22,
    "source": "Graph API insights 10/28~"
   },
   {
@@ -1409,7 +1409,7 @@
    "character": "김춘자",
    "platform": "인스타그램",
    "daily": null,
-   "total": 22721,
+   "total": 23111,
    "link_taps": 148,
    "source": "Graph API insights 10/28~"
   },
@@ -1420,6 +1420,15 @@
    "daily": null,
    "total": 147,
    "link_taps": 1,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-02",
+   "character": "냉미남 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 0,
+   "link_taps": 0,
    "source": "Graph API insights 10/28~"
   },
   {
