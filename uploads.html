@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>온드미디어 매일 업로드</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+:root{--bg:#F5F5F7;--panel:#FFF;--fg:#1D1D1F;--muted:#6E6E73;--line:rgba(29,29,31,.12);--track:rgba(29,29,31,.06);--brand:#0096FA;--bad:#E5342B;--ok:#1E9E45;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#111113;--panel:#1C1C1E;--fg:#F5F5F7;--muted:#A1A1A6;--line:rgba(255,255,255,.14);--track:rgba(255,255,255,.07);--brand:#3DB2FF;--bad:#FF6961;--ok:#30D158;color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg)}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+main{max-width:1180px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:24px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:28px;font-weight:800;text-wrap:balance}
+.rule{margin:6px 0 0;color:var(--muted);font-size:14px;font-weight:500}
+.stamp{color:var(--muted);font-size:12px;text-align:right;line-height:1.6}
+.stamp a{color:var(--brand);text-decoration:none;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--panel);border:.6px solid var(--line);border-radius:20px;padding:20px;min-width:0}
+.tile .k{font-size:13px;font-weight:600;color:var(--muted)}
+.tile .v{font-size:40px;font-weight:800;line-height:1.15;margin-top:6px}
+.tile .v small{font-size:18px;font-weight:600;color:var(--muted)}
+.tile .s{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
+.zero{color:var(--bad)}
+.bar{height:8px;border-radius:99px;background:var(--track);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:var(--brand);border-radius:99px}
+h2{margin:0 0 12px;font-size:17px;font-weight:700}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:separate;border-spacing:3px;font-size:13px}
+th,td{padding:0;text-align:center}
+thead th{font-weight:600;color:var(--muted);font-size:11px;padding-bottom:4px;min-width:34px;line-height:1.3}
+thead th.sun{color:var(--bad);opacity:.7}
+thead th.today{color:var(--brand);font-weight:800}
+tbody th{position:sticky;left:0;background:var(--panel);text-align:left;padding-right:10px;white-space:nowrap;font-weight:700;font-size:14px;z-index:1}
+tbody th i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+tbody th span{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-left:14px}
+td button{all:unset;box-sizing:border-box;display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--track);font-weight:700;cursor:pointer}
+td button:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+td.sun button{background:transparent;border:1px dashed var(--line)}
+td.today button{box-shadow:inset 0 0 0 2px var(--brand)}
+td button.sel{outline:2px solid var(--fg);outline-offset:1px}
+tr.sep th{padding-top:14px;font-size:12px;color:var(--muted);font-weight:600;background:transparent}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--muted)}
+.legend b{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:4px;background:var(--track)}
+.detail ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.detail li{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:10px 12px;border-radius:12px;background:var(--track)}
+.detail li .g{font-weight:700;font-size:13px;white-space:nowrap}
+.detail li a{color:inherit;font-weight:600;text-decoration:none;min-width:0}
+.detail li a:hover{text-decoration:underline}
+.detail li .m{font-size:12px;color:var(--muted);margin-left:auto}
+.empty{color:var(--muted);font-size:14px;padding:8px 0}
+.note{font-size:12px;color:var(--muted);line-height:1.6;margin:0}
+#err{color:var(--bad)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>온드미디어 매일 업로드</h1>
+      <p class="rule">기준: 운영 중인 계정마다 하루 1편, 일요일은 쉼</p>
+    </div>
+    <div class="stamp"><div id="updated"></div><a href="./">조회수 전광판 보기</a></div>
+  </header>
+  <section class="tiles" id="tiles"></section>
+  <section class="card">
+    <h2>계정별 하루 업로드 편 수</h2>
+    <div class="scroll" id="gridwrap"><table id="grid"></table></div>
+    <div class="legend"><span><b></b>0편</span><span><b style="background:var(--brand);opacity:.35"></b>1편 이상(색이 진할수록 많음)</span><span><b style="background:transparent;border:1px dashed var(--line)"></b>일요일</span><span><b style="box-shadow:inset 0 0 0 2px var(--brand);background:transparent"></b>오늘</span></div>
+  </section>
+  <section class="card detail">
+    <h2 id="dtitle"></h2>
+    <div id="dlist"></div>
+  </section>
+  <p class="note">한국·일본·대만과 유튜브·인스타그램·틱톡에 같은 편을 올리면 1편으로 셉니다. 정기 수집(9·12·15·18·21시) 때 바뀌므로 방금 올린 편은 다음 수집 뒤에 보입니다.</p>
+  <p id="err" hidden></p>
+</main>
+<script>
+const W = ["일","월","화","수","목","금","토"];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dow = d => new Date(d + "T12:00:00").getDay();
+const md = d => `${+d.slice(5,7)}/${+d.slice(8,10)}`;
+let D, sel;
+
+function render(){
+  const days = D.days, today = D.today;
+  const active = D.groups.filter(g => !g.paused && Object.keys(g.days).length);
+  const rest = D.groups.filter(g => !active.includes(g));
+  const n = (g,d) => (g.days[d]||[]).length;
+  const dayTotal = d => D.groups.reduce((s,g)=>s+n(g,d),0);
+
+  // 이번 주(월요일부터 오늘까지)
+  const td = new Date(today + "T12:00:00"), mon = new Date(td); mon.setDate(td.getDate() - ((td.getDay()+6)%7));
+  const week = days.filter(d => new Date(d+"T12:00:00") >= mon);
+  const workDays = week.filter(d => dow(d) !== 0);
+  const weekDone = active.reduce((s,g)=> s + workDays.filter(d=>n(g,d)>0).length, 0);
+  const weekGoal = active.length * 6;
+  const todayN = dayTotal(today);
+  const todayAcc = active.filter(g=>n(g,today)>0).length;
+  // 마지막 업로드부터 쉰 날(일요일 빼고)
+  let gap = 0;
+  for (let i = days.length-1; i>=0; i--){ const d = days[i]; if (D.groups.some(g=>n(g,d)>0)) break; if (dow(d)!==0) gap++; }
+  const pct = weekGoal ? Math.min(100, Math.round(weekDone/weekGoal*100)) : 0;
+
+  document.getElementById("updated").textContent = "마지막 수집 " + D.updated.replace(/^\d{4}-/,"").replace("-","/").slice(0,11);
+  document.getElementById("tiles").innerHTML = `
+    <div class="card tile"><div class="k">오늘 ${md(today)}(${W[dow(today)]}) 올린 편</div>
+      <div class="v ${todayN?"":"zero"}">${todayN}<small>편</small></div>
+      <div class="s">운영 계정 ${active.length}개 중 ${todayAcc}개 올림</div></div>
+    <div class="card tile"><div class="k">이번 주 목표 칸 (계정 × 6일)</div>
+      <div class="v">${weekDone}<small> / ${weekGoal}</small></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="s">계정마다 그날 1편 이상 올리면 한 칸</div></div>
+    <div class="card tile"><div class="k">업로드 없이 지난 날</div>
+      <div class="v ${gap?"zero":""}">${gap}<small>일</small></div>
+      <div class="s">${gap ? "일요일 빼고 연속으로 0편" : "오늘 또는 직전 근무일에 올림"}</div></div>`;
+
+  // 표
+  let h = "<thead><tr><th></th>" + days.map(d=>`<th class="${dow(d)===0?"sun":""} ${d===today?"today":""}">${md(d)}<br>${W[dow(d)]}</th>`).join("") + "</tr></thead><tbody>";
+  const row = g => {
+    const tot = Object.values(g.days).reduce((s,v)=>s+v.length,0);
+    return `<tr><th><i style="background:${esc(g.color)}"></i>${esc(g.name)}<span>${tot}편 · 마지막 ${g.last?md(g.last):"없음"}</span></th>` +
+      days.map(d=>{ const c=n(g,d); const a=c?Math.min(1,.3+c*.17):0;
+        return `<td class="${dow(d)===0?"sun":""} ${d===today?"today":""}"><button data-d="${d}" aria-label="${esc(g.name)} ${md(d)} ${c}편" style="${c?`background:color-mix(in srgb, ${esc(g.color)} ${Math.round(a*100)}%, transparent)`:""}">${c||""}</button></td>`;}).join("") + "</tr>";
+  };
+  h += active.map(row).join("");
+  h += `<tr class="sep"><th>전체</th>` + days.map(d=>{const c=dayTotal(d);return `<td class="${dow(d)===0?"sun":""} ${d===today?"today":""}"><button data-d="${d}" class="${c||dow(d)===0?"":"zero"}" style="${c?"":"color:var(--bad)"}">${c|| (dow(d)===0?"":"0")}</button></td>`}).join("") + "</tr>";
+  if (rest.length){
+    h += `<tr class="sep"><th colspan="${days.length+1}">잠정 중지·쉬는 계정</th></tr>` + rest.map(row).join("");
+  }
+  h += "</tbody>";
+  const grid = document.getElementById("grid"); grid.innerHTML = h;
+  grid.querySelectorAll("button").forEach(b=>{ b.addEventListener("click", ()=>{ sel=b.dataset.d; detail(); }); });
+  const wrap = document.getElementById("gridwrap"); wrap.scrollLeft = wrap.scrollWidth;
+  if (!sel){ sel = today; if (!dayTotal(today)) { for (let i=days.length-1;i>=0;i--) if (D.groups.some(g=>n(g,days[i])>0)) { sel=days[i]; break; } } }
+  detail();
+}
+
+function detail(){
+  document.querySelectorAll("#grid button").forEach(b=>b.classList.toggle("sel", b.dataset.d===sel));
+  const items = [];
+  D.groups.forEach(g => (g.days[sel]||[]).forEach(v => items.push({g, v})));
+  document.getElementById("dtitle").textContent = `${md(sel)}(${W[dow(sel)]}) 올린 편 ${items.length}편`;
+  document.getElementById("dlist").innerHTML = items.length ? "<ul>" + items.map(({g,v}) =>
+    `<li><span class="g" style="color:${esc(g.color)}">${esc(g.name)}</span><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a><span class="m">${esc(v.countries.join("·"))} · ${esc(v.platforms.join("·"))}</span></li>`).join("") + "</ul>"
+    : `<div class="empty">${dow(sel)===0?"일요일, 쉬는 날이에요.":"이날은 올린 편이 없어요."}</div>`;
+}
+
+fetch("data/uploads.json?t=" + Date.now()).then(r=>r.json()).then(j=>{ D=j; render(); })
+  .catch(e=>{ const el=document.getElementById("err"); el.hidden=false; el.textContent="기록을 못 읽었어요: "+e; });
+</script>
+</body>
+</html>
