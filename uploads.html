@@ -27,6 +27,15 @@ h1{margin:0;font-size:28px;font-weight:800;text-wrap:balance}
 .bar{height:8px;border-radius:99px;background:var(--track);overflow:hidden;margin-top:10px}
 .bar i{display:block;height:100%;background:var(--brand);border-radius:99px}
 h2{margin:0 0 12px;font-size:17px;font-weight:700}
+.navrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.navrow h2{margin:0}
+.pager{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700}
+.pager span{min-width:120px;text-align:center}
+.pager button{all:unset;box-sizing:border-box;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:22px;line-height:1;cursor:pointer;background:var(--track)}
+.pager button:hover{background:color-mix(in srgb,var(--brand) 18%,transparent)}
+.pager button:disabled{opacity:.3;cursor:default}
+.pager button:focus-visible{outline:2px solid var(--brand)}
+td.future button{opacity:.35;cursor:default}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{border-collapse:separate;border-spacing:3px;font-size:13px}
 th,td{padding:0;text-align:center}
@@ -41,7 +50,7 @@ td button:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
 td.sun button{background:transparent;border:1px dashed var(--line)}
 td.today button{box-shadow:inset 0 0 0 2px var(--brand)}
 td button.sel{outline:2px solid var(--fg);outline-offset:1px}
-tr.sep th{padding-top:14px;font-size:12px;color:var(--muted);font-weight:600;background:transparent}
+tr.sep th{padding-top:14px;font-size:12px;color:var(--muted);font-weight:600;background:var(--panel)}
 .legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--muted)}
 .legend b{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:4px;background:var(--track)}
 .detail ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
@@ -66,7 +75,8 @@ tr.sep th{padding-top:14px;font-size:12px;color:var(--muted);font-weight:600;bac
   </header>
   <section class="tiles" id="tiles"></section>
   <section class="card">
-    <h2>계정별 하루 업로드 편 수</h2>
+    <div class="navrow"><h2>계정별 하루 업로드 편 수</h2>
+      <div class="pager"><button id="prev" aria-label="이전 2주">‹</button><span id="range"></span><button id="next" aria-label="다음 2주">›</button></div></div>
     <div class="scroll" id="gridwrap"><table id="grid"></table></div>
     <div class="legend"><span><b></b>0편</span><span><b style="background:var(--brand);opacity:.35"></b>1편 이상(색이 진할수록 많음)</span><span><b style="background:transparent;border:1px dashed var(--line)"></b>일요일</span><span><b style="box-shadow:inset 0 0 0 2px var(--brand);background:transparent"></b>오늘</span></div>
   </section>
@@ -82,11 +92,12 @@ const W = ["일","월","화","수","목","금","토"];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const dow = d => new Date(d + "T12:00:00").getDay();
 const md = d => `${+d.slice(5,7)}/${+d.slice(8,10)}`;
-let D, sel;
+let D, sel, page = 0; // page 0 = 지난주+이번 주, 1 = 그 전 2주 …
 
 function render(){
   const days = D.days, today = D.today;
-  const active = D.groups.filter(g => !g.paused && Object.keys(g.days).length);
+  const recent = new Date(today+"T12:00:00"); recent.setDate(recent.getDate()-14);
+  const active = D.groups.filter(g => !g.paused && g.last && new Date(g.last+"T12:00:00") >= recent);
   const rest = D.groups.filter(g => !active.includes(g));
   const n = (g,d) => (g.days[d]||[]).length;
   const dayTotal = d => D.groups.reduce((s,g)=>s+n(g,d),0);
@@ -117,23 +128,31 @@ function render(){
       <div class="v ${gap?"zero":""}">${gap}<small>일</small></div>
       <div class="s">${gap ? "일요일 빼고 연속으로 0편" : "오늘 또는 직전 근무일에 올림"}</div></div>`;
 
-  // 표
-  let h = "<thead><tr><th></th>" + days.map(d=>`<th class="${dow(d)===0?"sun":""} ${d===today?"today":""}">${md(d)}<br>${W[dow(d)]}</th>`).join("") + "</tr></thead><tbody>";
+  // 표: 월요일 시작 2주씩
+  const iso = x => `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,"0")}-${String(x.getDate()).padStart(2,"0")}`;
+  const first = new Date(mon); first.setDate(first.getDate() - 7 - 14*page);
+  const pd = Array.from({length:14}, (_,i)=>{ const x=new Date(first); x.setDate(x.getDate()+i); return iso(x); });
+  const oldest = new Date(D.start+"T12:00:00");
+  document.getElementById("range").textContent = `${md(pd[0])} ~ ${md(pd[13])}`;
+  document.getElementById("next").disabled = page===0;
+  document.getElementById("prev").disabled = new Date(pd[0]+"T12:00:00") <= oldest;
+  const cls = d => `${dow(d)===0?"sun":""} ${d===today?"today":""} ${d>today?"future":""}`;
+  let h = "<thead><tr><th></th>" + pd.map(d=>`<th class="${cls(d)}">${md(d)}<br>${W[dow(d)]}</th>`).join("") + "</tr></thead><tbody>";
   const row = g => {
-    const tot = Object.values(g.days).reduce((s,v)=>s+v.length,0);
-    return `<tr><th><i style="background:${esc(g.color)}"></i>${esc(g.name)}<span>${tot}편 · 마지막 ${g.last?md(g.last):"없음"}</span></th>` +
-      days.map(d=>{ const c=n(g,d); const a=c?Math.min(1,.3+c*.17):0;
-        return `<td class="${dow(d)===0?"sun":""} ${d===today?"today":""}"><button data-d="${d}" aria-label="${esc(g.name)} ${md(d)} ${c}편" style="${c?`background:color-mix(in srgb, ${esc(g.color)} ${Math.round(a*100)}%, transparent)`:""}">${c||""}</button></td>`;}).join("") + "</tr>";
+    const tot = pd.reduce((s,d)=>s+n(g,d),0);
+    return `<tr><th><i style="background:${esc(g.color)}"></i>${esc(g.name)}<span>2주 ${tot}편 · 마지막 ${g.last?md(g.last):"없음"}</span></th>` +
+      pd.map(d=>{ const c=n(g,d); const a=c?Math.min(1,.3+c*.17):0;
+        return `<td class="${cls(d)}"><button data-d="${d}" ${d>today?"disabled":""} aria-label="${esc(g.name)} ${md(d)} ${c}편" style="${c?`background:color-mix(in srgb, ${esc(g.color)} ${Math.round(a*100)}%, transparent)`:""}">${c||""}</button></td>`;}).join("") + "</tr>";
   };
   h += active.map(row).join("");
-  h += `<tr class="sep"><th>전체</th>` + days.map(d=>{const c=dayTotal(d);return `<td class="${dow(d)===0?"sun":""} ${d===today?"today":""}"><button data-d="${d}" class="${c||dow(d)===0?"":"zero"}" style="${c?"":"color:var(--bad)"}">${c|| (dow(d)===0?"":"0")}</button></td>`}).join("") + "</tr>";
+  h += `<tr class="sep"><th>전체<span>2주 ${pd.reduce((s,d)=>s+dayTotal(d),0)}편</span></th>` + pd.map(d=>{const c=dayTotal(d); const z=!c&&dow(d)!==0&&d<=today;
+    return `<td class="${cls(d)}"><button data-d="${d}" ${d>today?"disabled":""} style="${z?"color:var(--bad)":""}">${c||(z?"0":"")}</button></td>`}).join("") + "</tr>";
   if (rest.length){
-    h += `<tr class="sep"><th colspan="${days.length+1}">잠정 중지·쉬는 계정</th></tr>` + rest.map(row).join("");
+    h += `<tr class="sep"><th colspan="15">잠정 중지·쉬는 계정</th></tr>` + rest.map(row).join("");
   }
   h += "</tbody>";
   const grid = document.getElementById("grid"); grid.innerHTML = h;
-  grid.querySelectorAll("button").forEach(b=>{ b.addEventListener("click", ()=>{ sel=b.dataset.d; detail(); }); });
-  const wrap = document.getElementById("gridwrap"); wrap.scrollLeft = wrap.scrollWidth;
+  grid.querySelectorAll("button:not([disabled])").forEach(b=>{ b.addEventListener("click", ()=>{ sel=b.dataset.d; detail(); }); });
   if (!sel){ sel = today; if (!dayTotal(today)) { for (let i=days.length-1;i>=0;i--) if (D.groups.some(g=>n(g,days[i])>0)) { sel=days[i]; break; } } }
   detail();
 }
@@ -148,6 +167,8 @@ function detail(){
     : `<div class="empty">${dow(sel)===0?"일요일, 쉬는 날이에요.":"이날은 올린 편이 없어요."}</div>`;
 }
 
+document.getElementById("prev").addEventListener("click", ()=>{ page++; render(); });
+document.getElementById("next").addEventListener("click", ()=>{ if(page>0){ page--; render(); } });
 fetch("data/uploads.json?t=" + Date.now()).then(r=>r.json()).then(j=>{ D=j; render(); })
   .catch(e=>{ const el=document.getElementById("err"); el.hidden=false; el.textContent="기록을 못 읽었어요: "+e; });
 </script>
