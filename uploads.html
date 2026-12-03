@@ -44,6 +44,8 @@ thead th.sun{color:var(--bad);opacity:.7}
 thead th.today{color:var(--brand);font-weight:800}
 thead th:first-child{position:sticky;left:0;background:var(--panel);z-index:2}
 tbody th{position:sticky;left:0;background:var(--panel);box-shadow:4px 0 0 var(--panel);text-align:left;padding-right:10px;white-space:nowrap;font-weight:700;font-size:14px;z-index:1}
+tbody th a.sess{color:inherit;text-decoration:none;border-bottom:1.5px dashed color-mix(in srgb,var(--brand) 60%,transparent)}
+tbody th a.sess:hover{color:var(--brand)}
 tbody th i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
 tbody th span{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-left:14px}
 td button{all:unset;box-sizing:border-box;display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--track);font-weight:700;cursor:pointer}
@@ -87,7 +89,7 @@ tr.sep th[colspan] div{position:sticky;left:0;display:inline-block}
     <h2 id="dtitle"></h2>
     <div id="dlist"></div>
   </section>
-  <p class="note">한국·일본·대만과 유튜브·인스타그램·틱톡에 같은 편을 올리면 1편으로 셉니다. 정기 수집(9·12·15·18·21시) 때 바뀌므로 방금 올린 편은 다음 수집 뒤에 보입니다.</p>
+  <p class="note">한국·일본·대만과 유튜브·인스타그램·틱톡에 같은 편을 올리면 1편으로 셉니다. 정기 수집(9·12·15·18·21시) 때 바뀝니다. 계정 이름의 ↗ 를 누르면 그 계정 작업 대화창이 이 맥의 Claude 앱에서 열립니다(대화창 제목에 계정 이름이 들어간 가장 최근 창).</p>
   <p id="err" hidden></p>
 </main>
 <script>
@@ -95,7 +97,7 @@ const W = ["일","월","화","수","목","금","토"];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const dow = d => new Date(d + "T12:00:00").getDay();
 const md = d => `${+d.slice(5,7)}/${+d.slice(8,10)}`;
-let D, sel, page = 0; // page 0 = 지난주+이번 주, 1 = 그 전 2주 …
+let D, sel, L = {}, page = 0; // page 0 = 지난주+이번 주, 1 = 그 전 2주 …
 
 function render(){
   const days = D.days, today = D.today;
@@ -143,7 +145,7 @@ function render(){
   let h = "<thead><tr><th></th>" + pd.map(d=>`<th class="${cls(d)}">${md(d)}<br>${W[dow(d)]}</th>`).join("") + "</tr></thead><tbody>";
   const row = g => {
     const tot = pd.reduce((s,d)=>s+n(g,d),0);
-    return `<tr><th><i style="background:${esc(g.color)}"></i>${esc(g.name)}<span>2주 ${tot}편 · 마지막 ${g.last?md(g.last):"없음"}</span></th>` +
+    return `<tr><th><i style="background:${esc(g.color)}"></i>${L[g.name] ? `<a class="sess" href="${esc(L[g.name].link)}" title="이 계정 작업 대화창 열기 (이 맥의 Claude 앱)">${esc(g.name)} ↗</a>` : esc(g.name)}<span>2주 ${tot}편 · 마지막 ${g.last?md(g.last):"없음"}</span></th>` +
       pd.map(d=>{ const c=n(g,d); const a=c?Math.min(1,.3+c*.17):0;
         return `<td class="${cls(d)}"><button data-d="${d}" ${d>today?"disabled":""} aria-label="${esc(g.name)} ${md(d)} ${c}편" style="${c?`background:color-mix(in srgb, ${esc(g.color)} ${Math.round(a*100)}%, transparent)`:""}">${c||""}</button></td>`;}).join("") + "</tr>";
   };
@@ -174,7 +176,7 @@ function detail(){
 
 document.getElementById("prev").addEventListener("click", ()=>{ page++; render(); });
 document.getElementById("next").addEventListener("click", ()=>{ if(page>0){ page--; render(); } });
-fetch("data/uploads.json?t=" + Date.now()).then(r=>r.json()).then(j=>{ D=j; render(); })
+fetch("data/session_links.json?t=" + Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({})).then(l=>{ L=l||{}; return fetch("data/uploads.json?t=" + Date.now()); }).then(r=>r.json()).then(j=>{ D=j; render(); })
   .catch(e=>{ const el=document.getElementById("err"); el.hidden=false; el.textContent="기록을 못 읽었어요: "+e; });
 </script>
 </body>
