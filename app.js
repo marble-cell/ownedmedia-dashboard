@@ -1,14 +1,14 @@
   dash.calc('accounts_latest', {
     inputs: ['accounts'],
     title: '계정별 최신 기록',
-    description: '계정마다 가장 최근 기록과, 기간(10/28~11/30) 안의 누적 조회수, 전날 대비 팔로워·조회수 변화.',
+    description: '계정마다 가장 최근 기록과, 기간(10/28~12/31) 안의 누적 조회수, 전날 대비 팔로워·조회수 변화.',
     fn: (accounts) => {
       const out = [];
       for (const [account, rows] of d3.group(accounts, (r) => r.account)) {
         const s = rows.slice().sort((a, b) => a.date.localeCompare(b.date));
         const last = s[s.length - 1];
         const prev = s.length > 1 ? s[s.length - 2] : null;
-        const inWin = s.filter((r) => r.date <= '2026-11-30');
+        const inWin = s.filter((r) => r.date <= '2026-12-31');
         out.push({
           account, character: last.character, platform: last.platform, handle: last.handle, url: last.url, date: last.date, collected_at: last.collected_at || '',
           views: Number(last.views), followers: Number(last.followers), posts: Number(last.posts),
@@ -24,7 +24,7 @@
   dash.calc('kr_series', {
     inputs: ['accounts'],
     title: 'KR 날짜별 추이',
-    description: '날짜마다 계정별 그날까지의 마지막 기록을 모아, 모든 계정 누적 조회수 합(KR1, 11/30까지)과 팔로워가 가장 많은 계정의 값(KR2).',
+    description: '날짜마다 계정별 그날까지의 마지막 기록을 모아, 모든 계정 누적 조회수 합(KR1, 12/31까지)과 팔로워가 가장 많은 계정의 값(KR2).',
     fn: (accounts) => {
       const dates = Array.from(new Set(accounts.map((r) => r.date))).sort();
       const lastOf = new Map();
@@ -34,7 +34,7 @@
         const rs = Array.from(lastOf.values());
         return {
           date,
-          kr1: date <= '2026-11-30' ? d3.sum(rs, (r) => Number(r.views)) : null,
+          kr1: date <= '2026-12-31' ? d3.sum(rs, (r) => Number(r.views)) : null,
           kr2: d3.max(rs, (r) => Number(r.followers)),
           kr2_account: (rs.slice().sort((a, b) => Number(b.followers) - Number(a.followers))[0] || {}).account || '',
           accounts: rs.length,
@@ -51,8 +51,8 @@
       const top = (k) => accounts_latest.slice().sort((a, b) => b[k] - a[k])[0] || {};
       const f = top('followers'), l = top('views');
       const asOf = d3.max(accounts_latest, (r) => r.date) || '';
-      const day = asOf >= '2026-10-28' ? Math.min(34, Math.round((Date.parse(asOf) - Date.parse('2026-10-28')) / 86400000) + 1) : 0;
-      const elapsed = day / 34;
+      const day = asOf >= '2026-10-28' ? Math.min(65, Math.round((Date.parse(asOf) - Date.parse('2026-10-28')) / 86400000) + 1) : 0;
+      const elapsed = day / 65;
       const s = kr_series.slice().sort((a, b) => a.date.localeCompare(b.date));
       const last = s[s.length - 1] || {}, prev = s[s.length - 2] || null;
       const inWin = s.filter((r) => r.kr1 != null);
@@ -204,7 +204,7 @@
     if (v == null) { el.textContent = '—'; return; }
     const fill = document.createElement('div');
     fill.className = 'om-clock-fill';
-    fill.style.width = Math.min(100, (Number(v) / 34) * 100) + '%';
+    fill.style.width = Math.min(100, (Number(v) / 65) * 100) + '%';
     el.replaceChildren(fill);
   });
 
@@ -291,8 +291,8 @@
     const key = 'kr' + k;
     const target = k === '1' ? 10000000 : 10000;
     const start = new Date(k === '1' ? '2026-10-28T00:00:00' : '2026-10-29T00:00:00');
-    const nov1 = new Date('2026-11-01T00:00:00');
-    const end = new Date('2026-11-30T00:00:00');
+    const nov1 = new Date('2026-12-01T00:00:00');
+    const end = new Date('2026-12-31T00:00:00');
     const color = YONA.blue;
     const pts = rows.filter((r) => r[key] != null).map((r) => ({d: new Date(r.date + 'T00:00:00'), v: Number(r[key]), day: r.date}));
     const W = Math.max(280, el.clientWidth || 560), H = 230;
@@ -318,9 +318,9 @@
       .attr('stroke', 'var(--cds-chart-reference)').attr('stroke-width', 1.5);
     svg.append('text').attr('x', W - right + 6).attr('y', y(target) + 4).attr('font-size', 11)
       .attr('fill', 'var(--color-fg-muted)').text('목표 ' + compact(target));
-    svg.append('line').attr('x1', x(k === '1' ? start : nov1)).attr('y1', y(k === '1' ? 0 : (pts.length ? pts[0].v : 0)))
+    svg.append('line').attr('x1', x(start)).attr('y1', y(k === '1' ? 0 : (pts.length ? pts[0].v : 0)))
       .attr('x2', x(end)).attr('y2', y(target)).attr('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
-    const xt = [start, new Date('2026-11-15T00:00:00'), end];
+    const xt = [start, new Date('2026-12-01T00:00:00'), end];
     svg.append('g').selectAll('text').data(xt).join('text')
       .attr('x', x).attr('y', H - 5).attr('text-anchor', (d, i) => i === 0 ? 'start' : i === xt.length - 1 ? 'end' : 'middle')
       .attr('font-size', 11).attr('fill', 'var(--color-fg-muted)').text(d3.timeFormat('%-m/%-d'));
