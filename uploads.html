@@ -58,6 +58,15 @@ tr.sep th[colspan]{position:static}
 tr.sep th[colspan] div{position:sticky;left:0;display:inline-block}
 .legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--muted)}
 .legend b{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:4px;background:var(--track)}
+.plan{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.plan li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--track)}
+.plan .acc{font-weight:700;font-size:14px}
+.plan .t{font-weight:600;min-width:0}
+.plan .w{grid-column:2/4;font-size:12px;color:var(--muted)}
+.chip{font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.chip.done{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.chip.wait{background:color-mix(in srgb,var(--brand) 16%,transparent);color:var(--brand)}
+.chip.todo{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
 .detail ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .detail li{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:10px 12px;border-radius:12px;background:var(--track)}
 .detail li .g{font-weight:700;font-size:13px;white-space:nowrap}
@@ -79,6 +88,7 @@ tr.sep th[colspan] div{position:sticky;left:0;display:inline-block}
     <div class="stamp"><div id="updated"></div><a href="./">조회수 전광판 보기</a></div>
   </header>
   <section class="tiles" id="tiles"></section>
+  <section class="card" id="plancard" hidden><h2 id="plantitle">오늘 올릴 예정</h2><ul class="plan" id="planlist"></ul></section>
   <section class="card">
     <div class="navrow"><h2>계정별 하루 업로드 편 수</h2>
       <div class="pager"><button id="prev" aria-label="이전 2주">‹</button><span id="range"></span><button id="next" aria-label="다음 2주">›</button></div></div>
@@ -153,7 +163,7 @@ function render(){
   h += `<tr class="sep"><th>전체<span>2주 ${pd.reduce((s,d)=>s+dayTotal(d),0)}편</span></th>` + pd.map(d=>{const c=dayTotal(d); const z=!c&&dow(d)!==0&&d<=today;
     return `<td class="${cls(d)}"><button data-d="${d}" ${d>today?"disabled":""} style="${z?"color:var(--bad)":""}">${c||(z?"0":"")}</button></td>`}).join("") + "</tr>";
   if (rest.length){
-    h += `<tr class="sep"><th colspan="15"><div>잠정 중지·쉬는 계정</div></th></tr>` + rest.map(row).join("");
+    h += `<tr class="sep"><th colspan="15"><div>아이디 바꿔 이어 쓸 계정·쉬는 계정</div></th></tr>` + rest.map(row).join("");
   }
   h += "</tbody>";
   const grid = document.getElementById("grid"); grid.innerHTML = h;
@@ -162,6 +172,19 @@ function render(){
   wrap.scrollLeft = tdh ? Math.max(0, tdh.offsetLeft + tdh.offsetWidth - wrap.clientWidth + 40) : (page ? 0 : wrap.scrollWidth);
   if (!sel){ sel = today; if (!dayTotal(today)) { for (let i=days.length-1;i>=0;i--) if (D.groups.some(g=>n(g,days[i])>0)) { sel=days[i]; break; } } }
   detail();
+}
+
+
+function renderPlan(P){
+  if(!P||!P.items||P.date!==D.today) return;
+  const g = Object.fromEntries(D.groups.map(x=>[x.name,x]));
+  const done = name => (g[name]?.days[D.today]||[]).length;
+  const tot = P.items.reduce((s,i)=>s+i.n,0), got = P.items.reduce((s,i)=>s+Math.min(i.n,done(i.account)),0);
+  document.getElementById("plantitle").textContent = `오늘 올릴 예정 ${tot}편 · 올림 ${got}편`;
+  document.getElementById("planlist").innerHTML = P.items.map(i=>{ const d=done(i.account);
+    const chip = d>=i.n ? '<span class="chip done">올림</span>' : i.state==="예약" ? '<span class="chip wait">예약</span>' : `<span class="chip todo">${esc(i.state)} 중</span>`;
+    return `<li><span class="acc">${esc(i.account)}</span><span class="t">${esc(i.title)} · ${i.n}편${d?` (${Math.min(d,i.n)}편 올림)`:""}</span>${chip}${i.when?`<span class="w">${esc(i.when)}</span>`:""}</li>`;}).join("");
+  document.getElementById("plancard").hidden=false;
 }
 
 function detail(){
@@ -176,7 +199,7 @@ function detail(){
 
 document.getElementById("prev").addEventListener("click", ()=>{ page++; render(); });
 document.getElementById("next").addEventListener("click", ()=>{ if(page>0){ page--; render(); } });
-fetch("data/session_links.json?t=" + Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({})).then(l=>{ L=l||{}; return fetch("data/uploads.json?t=" + Date.now()); }).then(r=>r.json()).then(j=>{ D=j; render(); })
+fetch("data/session_links.json?t=" + Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({})).then(l=>{ L=l||{}; return fetch("data/uploads.json?t=" + Date.now()); }).then(r=>r.json()).then(j=>{ D=j; render(); return fetch("data/plan.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null); }).then(P=>renderPlan(P))
   .catch(e=>{ const el=document.getElementById("err"); el.hidden=false; el.textContent="기록을 못 읽었어요: "+e; });
 </script>
 </body>
