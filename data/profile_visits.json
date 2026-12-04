@@ -1607,7 +1607,7 @@
    "character": "건강봇 대만",
    "platform": "인스타그램",
    "daily": null,
-   "total": 16,
+   "total": 17,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
   },
@@ -1616,7 +1616,7 @@
    "character": "건강봇 일본",
    "platform": "인스타그램",
    "daily": null,
-   "total": 12557,
+   "total": 12576,
    "link_taps": 25,
    "source": "Graph API insights 10/28~"
   },
@@ -1634,8 +1634,8 @@
    "character": "김춘자",
    "platform": "인스타그램",
    "daily": null,
-   "total": 30369,
-   "link_taps": 231,
+   "total": 31081,
+   "link_taps": 239,
    "source": "Graph API insights 10/28~"
   },
   {
