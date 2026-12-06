@@ -6958,6 +6958,18 @@
    "account": "건강봇 일본 유튜브"
   },
   {
+   "character": "건강봇 일본",
+   "platform": "틱톡",
+   "handle": "taesik_nextdoor",
+   "url": "https://www.tiktok.com/@taesik_nextdoor",
+   "followers": 0,
+   "posts": 21,
+   "views": 1988,
+   "date": "2026-12-06",
+   "collected_at": "2026-12-06 08:25:43",
+   "account": "건강봇 일본 틱톡"
+  },
+  {
    "character": "건강봇 한국",
    "platform": "유튜브",
    "handle": "ahealth_bot_kr",
@@ -6970,6 +6982,18 @@
    "account": "건강봇 한국 유튜브"
   },
   {
+   "character": "건강봇 한국",
+   "platform": "틱톡",
+   "handle": "ahealth_bot_kr",
+   "url": "https://www.tiktok.com/@ahealth_bot_kr",
+   "followers": 7,
+   "posts": 22,
+   "views": 4701,
+   "date": "2026-12-06",
+   "collected_at": "2026-12-06 08:25:43",
+   "account": "건강봇 한국 틱톡"
+  },
+  {
    "character": "김춘자",
    "platform": "유튜브",
    "handle": "chun_ja82",
@@ -6980,6 +7004,18 @@
    "date": "2026-12-06",
    "collected_at": "2026-12-06 04:52:00",
    "account": "김춘자 유튜브"
+  },
+  {
+   "character": "김춘자",
+   "platform": "틱톡",
+   "handle": "chun_ja82",
+   "url": "https://www.tiktok.com/@chun_ja82",
+   "followers": 2849,
+   "posts": 19,
+   "views": 1602385,
+   "date": "2026-12-06",
+   "collected_at": "2026-12-06 08:25:43",
+   "account": "김춘자 틱톡"
   },
   {
    "character": "김태식",
