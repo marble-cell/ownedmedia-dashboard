@@ -1985,7 +1985,7 @@
    "character": "건강봇 일본",
    "platform": "인스타그램",
    "daily": null,
-   "total": 13758,
+   "total": 13810,
    "link_taps": 32,
    "source": "Graph API insights 10/28~"
   },
@@ -2003,8 +2003,8 @@
    "character": "김춘자",
    "platform": "인스타그램",
    "daily": null,
-   "total": 36085,
-   "link_taps": 311,
+   "total": 36209,
+   "link_taps": 312,
    "source": "Graph API insights 10/28~"
   },
   {
@@ -2022,6 +2022,15 @@
    "platform": "인스타그램",
    "daily": null,
    "total": 1,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-07",
+   "character": "냉미남 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 6,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
   },
