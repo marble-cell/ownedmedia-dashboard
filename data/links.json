@@ -618,10 +618,26 @@
   },
   {
    "date": "2026-12-06",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 4,
+   "installs": 1
+  },
+  {
+   "date": "2026-12-06",
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "인스타그램",
-   "clicks": 5,
+   "clicks": 14,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-06",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 2,
    "installs": 0
   }
  ]
