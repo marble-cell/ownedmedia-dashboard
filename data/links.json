@@ -663,6 +663,22 @@
    "channel": "틱톡",
    "clicks": 6,
    "installs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 1
+  },
+  {
+   "date": "2026-12-08",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 3,
+   "installs": 0
   }
  ]
 }

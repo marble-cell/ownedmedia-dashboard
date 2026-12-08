@@ -7768,9 +7768,9 @@
    "url": "https://www.youtube.com/@ahealth_bot_tw",
    "followers": 24,
    "posts": 22,
-   "views": 6906,
+   "views": 6907,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "건강봇 대만 유튜브"
   },
   {
@@ -7780,9 +7780,9 @@
    "url": "https://www.instagram.com/ahealth_bot_tw/",
    "followers": 2,
    "posts": 22,
-   "views": 2756,
+   "views": 2759,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "건강봇 대만 인스타그램"
   },
   {
@@ -7792,9 +7792,9 @@
    "url": "https://www.youtube.com/@ahealth_bot_jp",
    "followers": 38,
    "posts": 22,
-   "views": 18787,
+   "views": 18791,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "건강봇 일본 유튜브"
   },
   {
@@ -7802,12 +7802,24 @@
    "platform": "인스타그램",
    "handle": "ahealth_bot_jp",
    "url": "https://www.instagram.com/ahealth_bot_jp/",
-   "followers": 923,
+   "followers": 927,
    "posts": 22,
-   "views": 2166986,
+   "views": 2180336,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "건강봇 일본 인스타그램"
+  },
+  {
+   "character": "건강봇 일본",
+   "platform": "틱톡",
+   "handle": "taesik_nextdoor",
+   "url": "https://www.tiktok.com/@taesik_nextdoor",
+   "followers": 0,
+   "posts": 21,
+   "views": 2011,
+   "date": "2026-12-08",
+   "collected_at": "2026-12-08 15:21:37",
+   "account": "건강봇 일본 틱톡"
   },
   {
    "character": "건강봇 한국",
@@ -7818,7 +7830,7 @@
    "posts": 22,
    "views": 6507,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "건강봇 한국 유튜브"
   },
   {
@@ -7830,8 +7842,20 @@
    "posts": 22,
    "views": 15774,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "건강봇 한국 인스타그램"
+  },
+  {
+   "character": "건강봇 한국",
+   "platform": "틱톡",
+   "handle": "ahealth_bot_kr",
+   "url": "https://www.tiktok.com/@ahealth_bot_kr",
+   "followers": 7,
+   "posts": 22,
+   "views": 4818,
+   "date": "2026-12-08",
+   "collected_at": "2026-12-08 15:21:37",
+   "account": "건강봇 한국 틱톡"
   },
   {
    "character": "김춘자",
@@ -7840,9 +7864,9 @@
    "url": "https://www.youtube.com/@chun_ja82",
    "followers": 72,
    "posts": 20,
-   "views": 35523,
+   "views": 35533,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "김춘자 유튜브"
   },
   {
@@ -7850,12 +7874,24 @@
    "platform": "인스타그램",
    "handle": "chun_ja82",
    "url": "https://www.instagram.com/chun_ja82/",
-   "followers": 1086,
+   "followers": 1095,
    "posts": 20,
-   "views": 1933135,
+   "views": 1941623,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "김춘자 인스타그램"
+  },
+  {
+   "character": "김춘자",
+   "platform": "틱톡",
+   "handle": "chun_ja82",
+   "url": "https://www.tiktok.com/@chun_ja82",
+   "followers": 2866,
+   "posts": 19,
+   "views": 1618886,
+   "date": "2026-12-08",
+   "collected_at": "2026-12-08 15:21:37",
+   "account": "김춘자 틱톡"
   },
   {
    "character": "김태식",
@@ -7864,9 +7900,9 @@
    "url": "https://www.youtube.com/@taesik_nextdoor",
    "followers": 5,
    "posts": 5,
-   "views": 9350,
+   "views": 9352,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "김태식 유튜브"
   },
   {
@@ -7878,7 +7914,7 @@
    "posts": 5,
    "views": 7211,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "김태식 인스타그램"
   },
   {
@@ -7890,7 +7926,7 @@
    "posts": 5,
    "views": 47,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "냉미남 대만 유튜브"
   },
   {
@@ -7902,7 +7938,7 @@
    "posts": 5,
    "views": 162,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "냉미남 대만 인스타그램"
   },
   {
@@ -7912,9 +7948,9 @@
    "url": "https://www.youtube.com/@ahealth_lover_jp",
    "followers": 0,
    "posts": 5,
-   "views": 41,
+   "views": 44,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "냉미남 일본 유튜브"
   },
   {
@@ -7926,7 +7962,7 @@
    "posts": 5,
    "views": 5311,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "냉미남 일본 인스타그램"
   },
   {
@@ -7938,7 +7974,7 @@
    "posts": 5,
    "views": 3555,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "냉미남 한국 유튜브"
   },
   {
@@ -7950,7 +7986,7 @@
    "posts": 7,
    "views": 182,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뇌해설 대만 유튜브"
   },
   {
@@ -7962,7 +7998,7 @@
    "posts": 7,
    "views": 172,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뇌해설 대만 인스타그램"
   },
   {
@@ -7972,9 +8008,9 @@
    "url": "https://www.youtube.com/@pretty_health_jp",
    "followers": 3,
    "posts": 7,
-   "views": 2647,
+   "views": 2648,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뇌해설 일본 유튜브"
   },
   {
@@ -7986,7 +8022,7 @@
    "posts": 7,
    "views": 5604,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뇌해설 일본 인스타그램"
   },
   {
@@ -7998,7 +8034,7 @@
    "posts": 7,
    "views": 1483,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뇌해설 한국 유튜브"
   },
   {
@@ -8010,7 +8046,7 @@
    "posts": 7,
    "views": 851,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뇌해설 한국 인스타그램"
   },
   {
@@ -8020,9 +8056,9 @@
    "url": "https://www.youtube.com/@fit_mija82_tw",
    "followers": 2,
    "posts": 1,
-   "views": 383,
+   "views": 386,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "미자 할매 대만 유튜브"
   },
   {
@@ -8032,10 +8068,22 @@
    "url": "https://www.youtube.com/@fit_mija82_jp",
    "followers": 5,
    "posts": 1,
-   "views": 797,
+   "views": 798,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "미자 할매 일본 유튜브"
+  },
+  {
+   "character": "미자 할매 일본",
+   "platform": "인스타그램",
+   "handle": "fit_mija82_jp",
+   "url": "https://www.instagram.com/fit_mija82_jp/",
+   "followers": 0,
+   "posts": 0,
+   "views": 0,
+   "date": "2026-12-08",
+   "collected_at": "2026-12-08 15:21:37",
+   "account": "미자 할매 일본 인스타그램"
   },
   {
    "character": "미자 할매 한국",
@@ -8046,8 +8094,20 @@
    "posts": 3,
    "views": 2863,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "미자 할매 한국 유튜브"
+  },
+  {
+   "character": "미자 할매 한국",
+   "platform": "인스타그램",
+   "handle": "fit_mija82_kr",
+   "url": "https://www.instagram.com/fit_mija82_kr/",
+   "followers": 0,
+   "posts": 0,
+   "views": 0,
+   "date": "2026-12-08",
+   "collected_at": "2026-12-08 15:21:37",
+   "account": "미자 할매 한국 인스타그램"
   },
   {
    "character": "뼈톡 대만",
@@ -8058,7 +8118,7 @@
    "posts": 13,
    "views": 96,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뼈톡 대만 유튜브"
   },
   {
@@ -8070,7 +8130,7 @@
    "posts": 13,
    "views": 1540,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뼈톡 대만 인스타그램"
   },
   {
@@ -8080,9 +8140,9 @@
    "url": "https://www.youtube.com/@bonetalk_jp",
    "followers": 0,
    "posts": 13,
-   "views": 196,
+   "views": 197,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뼈톡 일본 유튜브"
   },
   {
@@ -8092,9 +8152,9 @@
    "url": "https://www.instagram.com/bonetalk_jp/",
    "followers": 1,
    "posts": 13,
-   "views": 3840,
+   "views": 3842,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뼈톡 일본 인스타그램"
   },
   {
@@ -8106,7 +8166,7 @@
    "posts": 13,
    "views": 138,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뼈톡 한국 유튜브"
   },
   {
@@ -8118,7 +8178,7 @@
    "posts": 13,
    "views": 1606,
    "date": "2026-12-08",
-   "collected_at": "2026-12-08 09:20:40",
+   "collected_at": "2026-12-08 15:21:37",
    "account": "뼈톡 한국 인스타그램"
   }
  ]
