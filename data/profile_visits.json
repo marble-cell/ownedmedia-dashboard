@@ -1973,6 +1973,33 @@
   },
   {
    "date": "2026-12-07",
+   "character": "건강봇 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 19,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-07",
+   "character": "건강봇 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 13873,
+   "link_taps": 32,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-07",
+   "character": "건강봇 한국",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 21,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-07",
    "character": "김춘자",
    "platform": "인스타그램",
    "daily": null,
@@ -1991,55 +2018,10 @@
   },
   {
    "date": "2026-12-07",
-   "character": "건강봇 한국",
+   "character": "냉미남 대만",
    "platform": "인스타그램",
    "daily": null,
-   "total": 21,
-   "link_taps": 0,
-   "source": "Graph API insights 10/28~"
-  },
-  {
-   "date": "2026-12-07",
-   "character": "건강봇 일본",
-   "platform": "인스타그램",
-   "daily": null,
-   "total": 13873,
-   "link_taps": 32,
-   "source": "Graph API insights 10/28~"
-  },
-  {
-   "date": "2026-12-07",
-   "character": "건강봇 대만",
-   "platform": "인스타그램",
-   "daily": null,
-   "total": 19,
-   "link_taps": 0,
-   "source": "Graph API insights 10/28~"
-  },
-  {
-   "date": "2026-12-07",
-   "character": "뼈톡 한국",
-   "platform": "인스타그램",
-   "daily": null,
-   "total": 4,
-   "link_taps": 0,
-   "source": "Graph API insights 10/28~"
-  },
-  {
-   "date": "2026-12-07",
-   "character": "뼈톡 일본",
-   "platform": "인스타그램",
-   "daily": null,
-   "total": 9,
-   "link_taps": 0,
-   "source": "Graph API insights 10/28~"
-  },
-  {
-   "date": "2026-12-07",
-   "character": "뼈톡 대만",
-   "platform": "인스타그램",
-   "daily": null,
-   "total": 3,
+   "total": 1,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
   },
@@ -2054,7 +2036,7 @@
   },
   {
    "date": "2026-12-07",
-   "character": "냉미남 대만",
+   "character": "뇌해설 대만",
    "platform": "인스타그램",
    "daily": null,
    "total": 1,
@@ -2081,10 +2063,145 @@
   },
   {
    "date": "2026-12-07",
+   "character": "뼈톡 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 3,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-07",
+   "character": "뼈톡 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 9,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-07",
+   "character": "뼈톡 한국",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 4,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "건강봇 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 21,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "건강봇 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 14073,
+   "link_taps": 33,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "건강봇 한국",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 21,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "김춘자",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 36622,
+   "link_taps": 316,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "김태식",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 150,
+   "link_taps": 1,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "냉미남 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 1,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "냉미남 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 6,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
    "character": "뇌해설 대만",
    "platform": "인스타그램",
    "daily": null,
    "total": 1,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "뇌해설 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 13,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "뇌해설 한국",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 0,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "뼈톡 대만",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 5,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "뼈톡 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 9,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-08",
+   "character": "뼈톡 한국",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 4,
    "link_taps": 0,
    "source": "Graph API insights 10/28~"
   }
