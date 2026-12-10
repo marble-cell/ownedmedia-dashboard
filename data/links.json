@@ -701,7 +701,15 @@
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "인스타그램",
-   "clicks": 5,
+   "clicks": 10,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-09",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 1,
    "installs": 0
   },
   {
