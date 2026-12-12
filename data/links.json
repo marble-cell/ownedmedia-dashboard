@@ -735,6 +735,46 @@
    "channel": "틱톡",
    "clicks": 2,
    "installs": 0
+  },
+  {
+   "date": "2026-12-11",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 12,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-11",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-12",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 5,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-12",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 3,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-12",
+   "character": "냉미남",
+   "media_source": "Social_ahealth_lover",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
   }
  ]
 }
