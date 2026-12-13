@@ -1901,6 +1901,15 @@
   },
   {
    "date": "2026-12-06",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 617,
+   "total": 113318,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
+  },
+  {
+   "date": "2026-12-06",
    "character": "김태식",
    "platform": "인스타그램",
    "daily": null,
@@ -2006,6 +2015,15 @@
    "total": 36337,
    "link_taps": 313,
    "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-07",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 323,
+   "total": 113641,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
   },
   {
    "date": "2026-12-07",
@@ -2126,6 +2144,15 @@
   },
   {
    "date": "2026-12-08",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 336,
+   "total": 113977,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
+  },
+  {
+   "date": "2026-12-08",
    "character": "김태식",
    "platform": "인스타그램",
    "daily": null,
@@ -2240,6 +2267,15 @@
    "total": 37995,
    "link_taps": 333,
    "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-09",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 341,
+   "total": 114318,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
   },
   {
    "date": "2026-12-09",
@@ -2360,6 +2396,15 @@
   },
   {
    "date": "2026-12-10",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 373,
+   "total": 114691,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
+  },
+  {
+   "date": "2026-12-10",
    "character": "김태식",
    "platform": "인스타그램",
    "daily": null,
@@ -2474,6 +2519,15 @@
    "total": 39299,
    "link_taps": 349,
    "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-11",
+   "character": "김춘자",
+   "platform": "틱톡",
+   "daily": 346,
+   "total": 115037,
+   "link_taps": null,
+   "source": "TikTok Studio pv_history"
   },
   {
    "date": "2026-12-11",
