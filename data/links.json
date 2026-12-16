@@ -775,6 +775,70 @@
    "channel": "인스타그램",
    "clicks": 1,
    "installs": 0
+  },
+  {
+   "date": "2026-12-13",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 5,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-13",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-14",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 3,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-14",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 7,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-14",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 3,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-15",
+   "character": "건강봇",
+   "media_source": "Social_ahealth_bot",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-15",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "인스타그램",
+   "clicks": 6,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-15",
+   "character": "김춘자",
+   "media_source": "Social_chunja",
+   "channel": "틱톡",
+   "clicks": 2,
+   "installs": 0
   }
  ]
 }
