@@ -151504,11 +151504,11 @@
    "posted_at": "2026-11-25T09:15",
    "views": 16,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:-7ZAs-CiG2E"
   },
   {
@@ -151521,11 +151521,11 @@
    "posted_at": "2026-10-30T18:30",
    "views": 2286,
    "likes": 12,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:-Iu7_nvhmF4"
   },
   {
@@ -151538,11 +151538,11 @@
    "posted_at": "2026-12-01T17:05",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:-NHYgBd40CI"
   },
   {
@@ -151555,11 +151555,11 @@
    "posted_at": "2026-11-22T17:12",
    "views": 401,
    "likes": 6,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:-kJKF_MchI4"
   },
   {
@@ -151572,11 +151572,11 @@
    "posted_at": "2026-11-25T17:00",
    "views": 1364,
    "likes": 17,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:0F44HXqYvsc"
   },
   {
@@ -151589,11 +151589,11 @@
    "posted_at": "2026-11-24T14:35",
    "views": 11,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:0SopL0RMqOk"
   },
   {
@@ -151606,12 +151606,29 @@
    "posted_at": "2026-12-04T14:57",
    "views": 288,
    "likes": 8,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:0hpRTxFo8fo"
+  },
+  {
+   "character": "뼈톡 대만",
+   "platform": "유튜브",
+   "video_id": "0zyyn5W9Gdk",
+   "title": "얼굴은 원래대로 돌아왔는데 포인트는 남았어요",
+   "url": "https://www.youtube.com/shorts/0zyyn5W9Gdk",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 20,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:0zyyn5W9Gdk"
   },
   {
    "character": "뼈톡 일본",
@@ -151623,11 +151640,11 @@
    "posted_at": "2026-11-24T17:15",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:1Z6ycXsRNtU"
   },
   {
@@ -151640,11 +151657,11 @@
    "posted_at": "2026-11-25T19:00",
    "views": 26,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:1h-Z60pZ1lI"
   },
   {
@@ -151657,11 +151674,11 @@
    "posted_at": "2026-11-06T17:55",
    "views": 2507,
    "likes": 7,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:22LQ34e2_NQ"
   },
   {
@@ -151674,11 +151691,11 @@
    "posted_at": "2026-11-24T13:15",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:25_Cl1_gr0A"
   },
   {
@@ -151691,11 +151708,11 @@
    "posted_at": "2026-11-25T16:40",
    "views": 1,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:2IS35TszrRA"
   },
   {
@@ -151708,11 +151725,11 @@
    "posted_at": "2026-11-24T13:15",
    "views": 17,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:3_ZUmBGqAlo"
   },
   {
@@ -151725,11 +151742,11 @@
    "posted_at": "2026-11-24T18:30",
    "views": 41,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:3i3FbSrwAI0"
   },
   {
@@ -151742,11 +151759,11 @@
    "posted_at": "2026-11-22T17:12",
    "views": 130,
    "likes": 6,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:40Fs9YOrb0s"
   },
   {
@@ -151759,12 +151776,29 @@
    "posted_at": "2026-11-25T18:23",
    "views": 398,
    "likes": 3,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:4msQVoq7hL0"
+  },
+  {
+   "character": "뇌해설 일본",
+   "platform": "유튜브",
+   "video_id": "5AQchEmxt_s",
+   "title": "일주일 뒤 → 일주일 전",
+   "url": "https://www.youtube.com/shorts/5AQchEmxt_s",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 0,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:5AQchEmxt_s"
   },
   {
    "character": "건강봇 대만",
@@ -151776,11 +151810,11 @@
    "posted_at": "2026-11-22T16:29",
    "views": 565,
    "likes": 10,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:5FissNqWgNU"
   },
   {
@@ -151793,11 +151827,11 @@
    "posted_at": "2026-11-24T14:35",
    "views": 1488,
    "likes": 16,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:5Mol1VoHC28"
   },
   {
@@ -151810,11 +151844,11 @@
    "posted_at": "2026-11-25T18:33",
    "views": 383,
    "likes": 4,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:5VbYxSNNO-E"
   },
   {
@@ -151827,11 +151861,11 @@
    "posted_at": "2026-11-25T16:40",
    "views": 480,
    "likes": 3,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:5xkRRxb2RvI"
   },
   {
@@ -151844,11 +151878,11 @@
    "posted_at": "2026-11-23T21:06",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:6ITiNmBlpFM"
   },
   {
@@ -151861,12 +151895,29 @@
    "posted_at": "2026-11-24T19:00",
    "views": 1428,
    "likes": 11,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:6JFMWFngY_Y"
+  },
+  {
+   "character": "냉미남 일본",
+   "platform": "유튜브",
+   "video_id": "6N-wvN4Rdx0",
+   "title": "만 보 걸으면 잘생겨진다길래 일주일 걸어봤습니다",
+   "url": "https://www.youtube.com/shorts/6N-wvN4Rdx0",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 16,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:6N-wvN4Rdx0"
   },
   {
    "character": "뼈톡 한국",
@@ -151878,11 +151929,11 @@
    "posted_at": "2026-11-25T17:15",
    "views": 2,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:6dC7vOIRkPA"
   },
   {
@@ -151895,11 +151946,11 @@
    "posted_at": "2026-12-16T19:00",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:6pvCuNQ2gWg"
   },
   {
@@ -151912,11 +151963,11 @@
    "posted_at": "2026-11-22T15:47",
    "views": 1142,
    "likes": 6,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:6yHqD3bxoB0"
   },
   {
@@ -151929,11 +151980,11 @@
    "posted_at": "2026-11-25T20:30",
    "views": 14,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:70TzGxunzYc"
   },
   {
@@ -151946,11 +151997,11 @@
    "posted_at": "2026-12-01T22:00",
    "views": 1189,
    "likes": 24,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:77whIh3q-Cc"
   },
   {
@@ -151963,11 +152014,11 @@
    "posted_at": "2026-11-23T15:15",
    "views": 10,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:8K1VdwjnsoY"
   },
   {
@@ -151978,13 +152029,13 @@
    "url": "https://www.youtube.com/shorts/8dfBHBP7U54",
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T17:12",
-   "views": 1149,
+   "views": 1150,
    "likes": 23,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:8dfBHBP7U54"
   },
   {
@@ -151997,11 +152048,11 @@
    "posted_at": "2026-11-25T19:15",
    "views": 110,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:8ivSpcTK5YQ"
   },
   {
@@ -152014,11 +152065,11 @@
    "posted_at": "2026-12-04T18:00",
    "views": 1376,
    "likes": 20,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:8trEysccNIc"
   },
   {
@@ -152031,11 +152082,11 @@
    "posted_at": "2026-11-23T22:52",
    "views": 79,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:9MHlB6xtGTg"
   },
   {
@@ -152048,11 +152099,11 @@
    "posted_at": "2026-11-24T22:30",
    "views": 1,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:9MvW1UHddTw"
   },
   {
@@ -152065,11 +152116,11 @@
    "posted_at": "2026-11-23T17:05",
    "views": 981,
    "likes": 11,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:9o4kYdTgzlo"
   },
   {
@@ -152082,11 +152133,11 @@
    "posted_at": "2026-11-19T22:24",
    "views": 14,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:9yyJF3RECDw"
   },
   {
@@ -152099,11 +152150,11 @@
    "posted_at": "2026-11-25T19:00",
    "views": 30,
    "likes": 2,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:AUANs_v0Z_U"
   },
   {
@@ -152116,11 +152167,11 @@
    "posted_at": "2026-11-22T15:47",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:AkutgAIr0qo"
   },
   {
@@ -152133,11 +152184,11 @@
    "posted_at": "2026-11-23T22:40",
    "views": 1240,
    "likes": 17,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Bc7bRG7LTNg"
   },
   {
@@ -152150,11 +152201,11 @@
    "posted_at": "2026-12-01T17:00",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:CRkTYOxaaUQ"
   },
   {
@@ -152167,11 +152218,11 @@
    "posted_at": "2026-11-25T19:15",
    "views": 2,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:CWx5P-BEhgU"
   },
   {
@@ -152184,11 +152235,11 @@
    "posted_at": "2026-11-24T20:30",
    "views": 10,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:CZ-HMM4w8J0"
   },
   {
@@ -152201,11 +152252,11 @@
    "posted_at": "2026-11-25T16:40",
    "views": 183,
    "likes": 0,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:CbtEt1AW8Sg"
   },
   {
@@ -152218,11 +152269,11 @@
    "posted_at": "2026-12-01T19:00",
    "views": 313,
    "likes": 4,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:D5naMlcVpUQ"
   },
   {
@@ -152239,7 +152290,7 @@
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:D7nQUS0-D0g"
   },
   {
@@ -152250,13 +152301,13 @@
    "url": "https://www.youtube.com/shorts/DgpIxEavWds",
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T17:06",
-   "views": 24,
+   "views": 25,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:DgpIxEavWds"
   },
   {
@@ -152269,11 +152320,11 @@
    "posted_at": "2026-10-28T19:54",
    "views": 1814,
    "likes": 10,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:E0gUqSBuA4I"
   },
   {
@@ -152286,11 +152337,11 @@
    "posted_at": "2026-11-19T22:28",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:EASLktgPJHw"
   },
   {
@@ -152303,11 +152354,11 @@
    "posted_at": "2026-11-19T22:24",
    "views": 203,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:EJrC_i2J3JI"
   },
   {
@@ -152320,12 +152371,29 @@
    "posted_at": "2026-11-23T17:15",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:EJxt8-Nh72o"
+  },
+  {
+   "character": "뇌해설 일본",
+   "platform": "유튜브",
+   "video_id": "EZXGSryf9ZU",
+   "title": "찬물샤워 30일 기록 (앱으로 포인트까지)",
+   "url": "https://www.youtube.com/shorts/EZXGSryf9ZU",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 4,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:EZXGSryf9ZU"
   },
   {
    "character": "냉미남 한국",
@@ -152337,11 +152405,11 @@
    "posted_at": "2026-11-24T14:35",
    "views": 761,
    "likes": 6,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:E_f1NQhD_5A"
   },
   {
@@ -152354,11 +152422,11 @@
    "posted_at": "2026-11-23T11:55",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Eb430jvir9I"
   },
   {
@@ -152371,11 +152439,11 @@
    "posted_at": "2026-11-22T16:29",
    "views": 279,
    "likes": 2,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Ev1DMqlD1r8"
   },
   {
@@ -152388,11 +152456,11 @@
    "posted_at": "2026-12-01T19:00",
    "views": 1191,
    "likes": 7,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:FJnipDI0vu8"
   },
   {
@@ -152405,11 +152473,11 @@
    "posted_at": "2026-12-01T18:00",
    "views": 1867,
    "likes": 16,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:FOJ7efV3GsI"
   },
   {
@@ -152422,11 +152490,11 @@
    "posted_at": "2026-11-22T15:47",
    "views": 21,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:FZkwIgN6wBA"
   },
   {
@@ -152439,11 +152507,11 @@
    "posted_at": "2026-12-03T12:55",
    "views": 1175,
    "likes": 21,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:GJVlPozqXPc"
   },
   {
@@ -152456,11 +152524,11 @@
    "posted_at": "2026-11-25T18:15",
    "views": 1111,
    "likes": 12,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:GKc7MzYjpow"
   },
   {
@@ -152473,11 +152541,11 @@
    "posted_at": "2026-11-23T20:39",
    "views": 1353,
    "likes": 10,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:GNwG8WkcjTY"
   },
   {
@@ -152490,11 +152558,11 @@
    "posted_at": "2026-11-25T17:30",
    "views": 417,
    "likes": 5,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:GTvhgX06syA"
   },
   {
@@ -152507,11 +152575,11 @@
    "posted_at": "2026-11-24T15:15",
    "views": 1,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:GbfI8NRS6oM"
   },
   {
@@ -152524,11 +152592,11 @@
    "posted_at": "2026-12-03T18:52",
    "views": 3367,
    "likes": 65,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:GhZKo3zm9IU"
   },
   {
@@ -152541,11 +152609,11 @@
    "posted_at": "2026-12-01T18:30",
    "views": 1355,
    "likes": 37,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:GrNRihqRu0E"
   },
   {
@@ -152558,11 +152626,11 @@
    "posted_at": "2026-11-25T16:40",
    "views": 1348,
    "likes": 16,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Ho1Rpm3CfrU"
   },
   {
@@ -152575,11 +152643,11 @@
    "posted_at": "2026-11-25T20:30",
    "views": 1133,
    "likes": 14,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:IJzPYjFkBkA"
   },
   {
@@ -152590,13 +152658,13 @@
    "url": "https://www.youtube.com/shorts/ITZEKgp6VWA",
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T20:30",
-   "views": 1243,
+   "views": 1244,
    "likes": 17,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:ITZEKgp6VWA"
   },
   {
@@ -152609,11 +152677,11 @@
    "posted_at": "2026-11-24T15:15",
    "views": 16,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:I_J3xH6xWyQ"
   },
   {
@@ -152626,11 +152694,11 @@
    "posted_at": "2026-11-23T13:15",
    "views": 2,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:IgEWjdV2QxY"
   },
   {
@@ -152641,13 +152709,13 @@
    "url": "https://www.youtube.com/shorts/IptQFsyI0_k",
    "posted": "2026-11-12",
    "posted_at": "2026-11-12T18:05",
-   "views": 2224,
+   "views": 2228,
    "likes": 6,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:IptQFsyI0_k"
   },
   {
@@ -152660,11 +152728,11 @@
    "posted_at": "2026-11-23T22:52",
    "views": 226,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:KhxkeFmVBjI"
   },
   {
@@ -152677,11 +152745,11 @@
    "posted_at": "2026-12-03T18:19",
    "views": 1337,
    "likes": 28,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:KpfZ9lzZoic"
   },
   {
@@ -152694,11 +152762,11 @@
    "posted_at": "2026-11-12T18:00",
    "views": 2097,
    "likes": 15,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:M0xRBY8xNio"
   },
   {
@@ -152711,11 +152779,11 @@
    "posted_at": "2026-11-24T11:15",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:M5haJw5ef_A"
   },
   {
@@ -152728,11 +152796,11 @@
    "posted_at": "2026-11-23T20:51",
    "views": 14,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:M8gKzIXdlgU"
   },
   {
@@ -152745,11 +152813,11 @@
    "posted_at": "2026-12-04T14:57",
    "views": 68,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:MRP9X-uV3jk"
   },
   {
@@ -152762,11 +152830,11 @@
    "posted_at": "2026-12-16T20:59",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:MX_3PO5jVUs"
   },
   {
@@ -152779,11 +152847,11 @@
    "posted_at": "2026-12-16T19:00",
    "views": 10,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:MsDhYVyB9KM"
   },
   {
@@ -152796,11 +152864,11 @@
    "posted_at": "2026-11-22T11:38",
    "views": 34,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:NNHTjwtdDNA"
   },
   {
@@ -152813,11 +152881,11 @@
    "posted_at": "2026-11-19T22:24",
    "views": 10,
    "likes": 2,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:NSe8avLXzv8"
   },
   {
@@ -152830,11 +152898,11 @@
    "posted_at": "2026-12-03T13:35",
    "views": 810,
    "likes": 12,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:N_PN1wFqSGo"
   },
   {
@@ -152847,11 +152915,11 @@
    "posted_at": "2026-12-03T18:53",
    "views": 1,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Nt6wAYwzOkE"
   },
   {
@@ -152864,11 +152932,11 @@
    "posted_at": "2026-11-22T11:38",
    "views": 22,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:O7XGT8IVbp4"
   },
   {
@@ -152881,11 +152949,11 @@
    "posted_at": "2026-12-03T13:30",
    "views": 60,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:OA63f2__lX0"
   },
   {
@@ -152898,11 +152966,11 @@
    "posted_at": "2026-11-24T14:35",
    "views": 269,
    "likes": 4,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:ObMbxrXzCQs"
   },
   {
@@ -152915,11 +152983,11 @@
    "posted_at": "2026-11-23T21:06",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:OjyleoR6I7k"
   },
   {
@@ -152932,11 +153000,11 @@
    "posted_at": "2026-11-25T10:58",
    "views": 9,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:P-7vYpFmETM"
   },
   {
@@ -152949,11 +153017,11 @@
    "posted_at": "2026-11-24T17:15",
    "views": 1,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:PD_bf8aS7L4"
   },
   {
@@ -152966,11 +153034,11 @@
    "posted_at": "2026-11-19T22:28",
    "views": 14,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:PPwevZm5Rqs"
   },
   {
@@ -152983,11 +153051,11 @@
    "posted_at": "2026-11-24T12:00",
    "views": 1,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:PwxrOkb4VxE"
   },
   {
@@ -153000,11 +153068,11 @@
    "posted_at": "2026-11-24T15:15",
    "views": 4,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:QGkCpV1yr90"
   },
   {
@@ -153015,13 +153083,13 @@
    "url": "https://www.youtube.com/shorts/R4LQ8apkS4M",
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T20:58",
-   "views": 225,
+   "views": 234,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:R4LQ8apkS4M"
   },
   {
@@ -153034,11 +153102,11 @@
    "posted_at": "2026-11-24T14:35",
    "views": 10,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Repp23S42II"
   },
   {
@@ -153051,11 +153119,11 @@
    "posted_at": "2026-11-23T11:55",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:RirEzXObXx0"
   },
   {
@@ -153072,7 +153140,7 @@
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Rk5L10Chmh8"
   },
   {
@@ -153085,11 +153153,11 @@
    "posted_at": "2026-11-23T20:39",
    "views": 1204,
    "likes": 28,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:S32ysOeXFBE"
   },
   {
@@ -153102,11 +153170,11 @@
    "posted_at": "2026-11-19T21:56",
    "views": 9,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:SRoHAsVolQQ"
   },
   {
@@ -153119,11 +153187,11 @@
    "posted_at": "2026-11-25T18:23",
    "views": 3,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Sx46XFAh4SA"
   },
   {
@@ -153136,11 +153204,11 @@
    "posted_at": "2026-11-22T15:05",
    "views": 1245,
    "likes": 10,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:T2EDJoI3FaQ"
   },
   {
@@ -153153,11 +153221,11 @@
    "posted_at": "2026-11-19T21:56",
    "views": 132,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:T5AK1idfBOg"
   },
   {
@@ -153170,11 +153238,11 @@
    "posted_at": "2026-11-24T20:30",
    "views": 15,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:TCaSgj3G0wg"
   },
   {
@@ -153187,11 +153255,11 @@
    "posted_at": "2026-11-23T20:36",
    "views": 86,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:TUZ4b1y7kUo"
   },
   {
@@ -153204,11 +153272,11 @@
    "posted_at": "2026-11-23T20:51",
    "views": 4,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:U2nL7urRyg0"
   },
   {
@@ -153219,13 +153287,13 @@
    "url": "https://www.youtube.com/shorts/UY6Im8h509c",
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T22:28",
-   "views": 78,
+   "views": 79,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:UY6Im8h509c"
   },
   {
@@ -153238,11 +153306,11 @@
    "posted_at": "2026-12-03T18:53",
    "views": 18,
    "likes": 0,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:VNIT5bJthnA"
   },
   {
@@ -153255,11 +153323,11 @@
    "posted_at": "2026-11-23T22:40",
    "views": 1304,
    "likes": 29,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:VQK7JVl97BU"
   },
   {
@@ -153272,11 +153340,11 @@
    "posted_at": "2026-11-23T11:11",
    "views": 5,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:VjfU1e16V80"
   },
   {
@@ -153293,7 +153361,7 @@
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:Wr0nlu9Bae0"
   },
   {
@@ -153306,11 +153374,11 @@
    "posted_at": "2026-11-25T19:00",
    "views": 1348,
    "likes": 16,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:X8EiUm2Vrd8"
   },
   {
@@ -153323,12 +153391,29 @@
    "posted_at": "2026-11-25T17:15",
    "views": 19,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:XZfnr3aGPFU"
+  },
+  {
+   "character": "냉미남 일본",
+   "platform": "유튜브",
+   "video_id": "YtF_Ot-4pek",
+   "title": "찬물 30일, 안 아픈 몸 만드는 법",
+   "url": "https://www.youtube.com/shorts/YtF_Ot-4pek",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 136,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:YtF_Ot-4pek"
   },
   {
    "character": "김춘자",
@@ -153340,11 +153425,11 @@
    "posted_at": "2026-10-29T18:00",
    "views": 360,
    "likes": 9,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:ZOIXizpSgmw"
   },
   {
@@ -153357,11 +153442,11 @@
    "posted_at": "2026-11-25T16:00",
    "views": 10,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:ZtROO43IY6o"
   },
   {
@@ -153372,13 +153457,13 @@
    "url": "https://www.youtube.com/shorts/_6Bw7_bTwmM",
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T21:00",
-   "views": 1224,
+   "views": 1229,
    "likes": 8,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:_6Bw7_bTwmM"
   },
   {
@@ -153391,12 +153476,29 @@
    "posted_at": "2026-11-23T11:55",
    "views": 6,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:_qCcFRu69zo"
+  },
+  {
+   "character": "뇌해설 대만",
+   "platform": "유튜브",
+   "video_id": "_rhEkuipv9k",
+   "title": "찬물샤워 30일 기록 (앱으로 포인트까지)",
+   "url": "https://www.youtube.com/shorts/_rhEkuipv9k",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 0,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:_rhEkuipv9k"
   },
   {
    "character": "김춘자",
@@ -153408,11 +153510,11 @@
    "posted_at": "2026-11-17T08:54",
    "views": 2956,
    "likes": 15,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:_sY-opcKbg4"
   },
   {
@@ -153425,11 +153527,11 @@
    "posted_at": "2026-11-25T18:15",
    "views": 1184,
    "likes": 17,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:a9z6lN7yTyE"
   },
   {
@@ -153442,11 +153544,11 @@
    "posted_at": "2026-12-16T17:26",
    "views": 13,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:amhRegFi0tI"
   },
   {
@@ -153463,7 +153565,7 @@
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:c-OHy3xScxM"
   },
   {
@@ -153476,12 +153578,29 @@
    "posted_at": "2026-11-24T12:00",
    "views": 174,
    "likes": 2,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:cMgUiNaTMlg"
+  },
+  {
+   "character": "냉미남 대만",
+   "platform": "유튜브",
+   "video_id": "cywmBFTyyfM",
+   "title": "만 보 걸으면 잘생겨진다길래 일주일 걸어봤습니다",
+   "url": "https://www.youtube.com/shorts/cywmBFTyyfM",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 90,
+   "likes": 1,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:cywmBFTyyfM"
   },
   {
    "character": "건강봇 일본",
@@ -153493,11 +153612,11 @@
    "posted_at": "2026-11-25T17:30",
    "views": 340,
    "likes": 5,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:d6aNjzOod-Q"
   },
   {
@@ -153508,13 +153627,13 @@
    "url": "https://www.youtube.com/shorts/dCYErxhX0Qc",
    "posted": "2026-10-28",
    "posted_at": "2026-10-28T21:35",
-   "views": 1912,
+   "views": 1913,
    "likes": 16,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:dCYErxhX0Qc"
   },
   {
@@ -153527,11 +153646,11 @@
    "posted_at": "2026-11-24T13:15",
    "views": 6,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:defq2ht7moo"
   },
   {
@@ -153544,11 +153663,11 @@
    "posted_at": "2026-11-22T15:05",
    "views": 665,
    "likes": 14,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:eJlpbGVzSvo"
   },
   {
@@ -153561,11 +153680,11 @@
    "posted_at": "2026-11-25T18:23",
    "views": 14,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:eq_Bh85HcjY"
   },
   {
@@ -153578,11 +153697,11 @@
    "posted_at": "2026-11-24T18:30",
    "views": 23,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:f1fK9oKa7HU"
   },
   {
@@ -153595,11 +153714,11 @@
    "posted_at": "2026-11-23T11:13",
    "views": 5,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:f9kDySQet88"
   },
   {
@@ -153616,7 +153735,7 @@
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:fjiloSqC7bg"
   },
   {
@@ -153629,11 +153748,11 @@
    "posted_at": "2026-11-23T12:03",
    "views": 3,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:flobUQzCD3Y"
   },
   {
@@ -153644,14 +153763,31 @@
    "url": "https://www.youtube.com/shorts/fmsonfgq0pA",
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T11:38",
-   "views": 33,
+   "views": 35,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:fmsonfgq0pA"
+  },
+  {
+   "character": "냉미남 대만",
+   "platform": "유튜브",
+   "video_id": "fn7PpLGOOGM",
+   "title": "찬물 30일, 안 아픈 몸 만드는 법",
+   "url": "https://www.youtube.com/shorts/fn7PpLGOOGM",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 96,
+   "likes": 1,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:fn7PpLGOOGM"
   },
   {
    "character": "건강봇 대만",
@@ -153663,11 +153799,11 @@
    "posted_at": "2026-11-25T17:30",
    "views": 544,
    "likes": 18,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:fv_yyGeIFPw"
   },
   {
@@ -153680,11 +153816,11 @@
    "posted_at": "2026-12-01T16:03",
    "views": 27,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:gNtPVBnFRO8"
   },
   {
@@ -153697,11 +153833,11 @@
    "posted_at": "2026-11-24T22:30",
    "views": 41,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:gZdn85AiOwo"
   },
   {
@@ -153712,13 +153848,13 @@
    "url": "https://www.youtube.com/shorts/gjB8MQJta5I",
    "posted": "2026-11-10",
    "posted_at": "2026-11-10T18:00",
-   "views": 2460,
+   "views": 2461,
    "likes": 46,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:gjB8MQJta5I"
   },
   {
@@ -153731,11 +153867,11 @@
    "posted_at": "2026-11-25T18:20",
    "views": 1433,
    "likes": 16,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:guyD4XoAcVU"
   },
   {
@@ -153748,11 +153884,11 @@
    "posted_at": "2026-11-25T16:40",
    "views": 958,
    "likes": 11,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:hg3ZHdK_H2Y"
   },
   {
@@ -153765,11 +153901,11 @@
    "posted_at": "2026-12-01T22:35",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:iDbYHq1xZdU"
   },
   {
@@ -153782,11 +153918,11 @@
    "posted_at": "2026-11-23T12:13",
    "views": 2,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:iqoTTYtj6Wk"
   },
   {
@@ -153799,11 +153935,11 @@
    "posted_at": "2026-11-24T14:35",
    "views": 4,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:jJqHupglkuk"
   },
   {
@@ -153816,11 +153952,11 @@
    "posted_at": "2026-11-23T11:55",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:kY0x2ZXqhiY"
   },
   {
@@ -153833,11 +153969,11 @@
    "posted_at": "2026-11-22T15:05",
    "views": 163,
    "likes": 4,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:kb-7xqaL2Mk"
   },
   {
@@ -153848,13 +153984,13 @@
    "url": "https://www.youtube.com/shorts/lONv9uMMPCw",
    "posted": "2026-11-01",
    "posted_at": "2026-11-01T22:13",
-   "views": 4277,
+   "views": 4279,
    "likes": 53,
-   "comments": 13,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:lONv9uMMPCw"
   },
   {
@@ -153867,12 +154003,29 @@
    "posted_at": "2026-11-25T10:58",
    "views": 25,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:lU4ZPBfnVeA"
+  },
+  {
+   "character": "뼈톡 일본",
+   "platform": "유튜브",
+   "video_id": "lcP2oqiGL78",
+   "title": "30일 찬물샤워, 숨 고르기까지 기록했더니",
+   "url": "https://www.youtube.com/shorts/lcP2oqiGL78",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 67,
+   "likes": 2,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:lcP2oqiGL78"
   },
   {
    "character": "뼈톡 일본",
@@ -153884,11 +154037,11 @@
    "posted_at": "2026-11-24T11:15",
    "views": 3,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:lm_SA9fUvrw"
   },
   {
@@ -153901,11 +154054,11 @@
    "posted_at": "2026-11-25T19:15",
    "views": 15,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:n7RpEpN-uUI"
   },
   {
@@ -153918,11 +154071,11 @@
    "posted_at": "2026-11-23T22:52",
    "views": 38,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:nPW1msRAmcI"
   },
   {
@@ -153935,11 +154088,11 @@
    "posted_at": "2026-11-20T15:04",
    "views": 18,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:oYFde5_3qcE"
   },
   {
@@ -153952,11 +154105,11 @@
    "posted_at": "2026-11-23T12:13",
    "views": 1,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:olzGszhnEog"
   },
   {
@@ -153969,11 +154122,11 @@
    "posted_at": "2026-11-25T18:33",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:oplxYD8DEkU"
   },
   {
@@ -153986,11 +154139,11 @@
    "posted_at": "2026-11-11T18:00",
    "views": 1537,
    "likes": 9,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:pFdfaNUaJoI"
   },
   {
@@ -154003,11 +154156,11 @@
    "posted_at": "2026-11-20T14:53",
    "views": 49,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:pP85ZJqbn8c"
   },
   {
@@ -154020,11 +154173,11 @@
    "posted_at": "2026-11-25T17:15",
    "views": 28,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:pbx-kA9Q6gg"
   },
   {
@@ -154037,11 +154190,11 @@
    "posted_at": "2026-11-24T12:00",
    "views": 3,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:pn0OZQYJ4Ls"
   },
   {
@@ -154052,13 +154205,13 @@
    "url": "https://www.youtube.com/shorts/pvIZgfpltrk",
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T08:00",
-   "views": 3047,
+   "views": 3049,
    "likes": 5,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:pvIZgfpltrk"
   },
   {
@@ -154069,13 +154222,13 @@
    "url": "https://www.youtube.com/shorts/q3ReUP9VXCk",
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T17:00",
-   "views": 1555,
+   "views": 1558,
    "likes": 9,
-   "comments": 2,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:q3ReUP9VXCk"
   },
   {
@@ -154088,11 +154241,11 @@
    "posted_at": "2026-11-24T14:35",
    "views": 1,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:q8SudDYsOqA"
   },
   {
@@ -154103,13 +154256,13 @@
    "url": "https://www.youtube.com/shorts/qBX7NsNbT_w",
    "posted": "2026-11-20",
    "posted_at": "2026-11-20T14:53",
-   "views": 56,
+   "views": 57,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:qBX7NsNbT_w"
   },
   {
@@ -154122,12 +154275,29 @@
    "posted_at": "2026-11-04T18:43",
    "views": 1917,
    "likes": 25,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:qON3bNUBdIE"
+  },
+  {
+   "character": "뼈톡 일본",
+   "platform": "유튜브",
+   "video_id": "qfcLhFRJYjU",
+   "title": "얼굴은 원래대로 돌아왔는데 포인트는 남았어요",
+   "url": "https://www.youtube.com/shorts/qfcLhFRJYjU",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 0,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:qfcLhFRJYjU"
   },
   {
    "character": "건강봇 대만",
@@ -154139,11 +154309,11 @@
    "posted_at": "2026-11-25T18:15",
    "views": 982,
    "likes": 26,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:r-KClEaADr0"
   },
   {
@@ -154156,11 +154326,11 @@
    "posted_at": "2026-12-04T14:57",
    "views": 1139,
    "likes": 24,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:r6kPDZeyv3A"
   },
   {
@@ -154171,13 +154341,13 @@
    "url": "https://www.youtube.com/shorts/rbuFqGTsrFE",
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T17:06",
-   "views": 92,
+   "views": 93,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:rbuFqGTsrFE"
   },
   {
@@ -154190,12 +154360,29 @@
    "posted_at": "2026-11-24T14:35",
    "views": 15,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:s1jIDtc6QU0"
+  },
+  {
+   "character": "뼈톡 대만",
+   "platform": "유튜브",
+   "video_id": "sV4rIOFzHLg",
+   "title": "30일 찬물샤워, 숨 고르기까지 기록했더니",
+   "url": "https://www.youtube.com/shorts/sV4rIOFzHLg",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 40,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:sV4rIOFzHLg"
   },
   {
    "character": "건강봇 한국",
@@ -154207,11 +154394,11 @@
    "posted_at": "2026-11-23T20:39",
    "views": 1268,
    "likes": 13,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:shrc5uKEscE"
   },
   {
@@ -154224,11 +154411,11 @@
    "posted_at": "2026-11-25T16:00",
    "views": 30,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:tKdfR8mitw4"
   },
   {
@@ -154241,11 +154428,11 @@
    "posted_at": "2026-11-25T16:00",
    "views": 16,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:tbVCEzML_mk"
   },
   {
@@ -154258,11 +154445,11 @@
    "posted_at": "2026-11-23T20:51",
    "views": 0,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:u3hAUH-SQxU"
   },
   {
@@ -154275,11 +154462,11 @@
    "posted_at": "2026-11-24T11:15",
    "views": 1,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:uiEwm6ZfGNA"
   },
   {
@@ -154292,11 +154479,11 @@
    "posted_at": "2026-11-25T18:33",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:vR5BtDjXa6E"
   },
   {
@@ -154309,11 +154496,11 @@
    "posted_at": "2026-12-01T22:30",
    "views": 26,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:v_i1tmwC3sM"
   },
   {
@@ -154326,11 +154513,11 @@
    "posted_at": "2026-11-23T12:03",
    "views": 20,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:vgiPrYcwkgM"
   },
   {
@@ -154343,11 +154530,11 @@
    "posted_at": "2026-11-24T14:36",
    "views": 21,
    "likes": 1,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:vsZAye2Zg1E"
   },
   {
@@ -154360,11 +154547,11 @@
    "posted_at": "2026-11-19T21:56",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:wqkQS64Muws"
   },
   {
@@ -154377,11 +154564,11 @@
    "posted_at": "2026-11-23T22:40",
    "views": 1446,
    "likes": 12,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:xKjiZdcirHw"
   },
   {
@@ -154394,12 +154581,29 @@
    "posted_at": "2026-11-25T16:40",
    "views": 142,
    "likes": 2,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:xYpq0Hm9704"
+  },
+  {
+   "character": "뇌해설 대만",
+   "platform": "유튜브",
+   "video_id": "xkIO7n1a9Po",
+   "title": "일주일 뒤 → 일주일 전",
+   "url": "https://www.youtube.com/shorts/xkIO7n1a9Po",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T16:30",
+   "views": 0,
+   "likes": 0,
+   "comments": null,
+   "saves": null,
+   "shares": null,
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17 15:13:57",
+   "video_key": "유튜브:xkIO7n1a9Po"
   },
   {
    "character": "건강봇 대만",
@@ -154411,11 +154615,11 @@
    "posted_at": "2026-12-01T19:05",
    "views": 8,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:z6DQyesFGjo"
   },
   {
@@ -154428,11 +154632,11 @@
    "posted_at": "2026-11-18T18:00",
    "views": 467,
    "likes": 9,
-   "comments": 1,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:zEkGD9QGvBw"
   },
   {
@@ -154445,11 +154649,11 @@
    "posted_at": "2026-11-22T16:29",
    "views": 9,
    "likes": 0,
-   "comments": 0,
+   "comments": null,
    "saves": null,
    "shares": null,
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "유튜브:zjaey0cLZ1g"
   },
   {
@@ -154457,7 +154661,7 @@
    "platform": "인스타그램",
    "video_id": "Df0lv07BOvb",
    "url": "https://www.instagram.com/reel/Df0lv07BOvb/",
-   "views": 23247,
+   "views": 23271,
    "views_note": null,
    "likes": 39,
    "comments": 2,
@@ -154468,7 +154672,7 @@
    "posted": "2026-11-17",
    "posted_at": "2026-11-17T08:58",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df0lv07BOvb"
   },
   {
@@ -154487,7 +154691,7 @@
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T08:17",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df3FyvST-nz"
   },
   {
@@ -154495,7 +154699,7 @@
    "platform": "인스타그램",
    "video_id": "Df4InJbBDs0",
    "url": "https://www.instagram.com/reel/Df4InJbBDs0/",
-   "views": 32326,
+   "views": 32359,
    "views_note": null,
    "likes": 79,
    "comments": 2,
@@ -154506,7 +154710,7 @@
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T18:01",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df4InJbBDs0"
   },
   {
@@ -154525,7 +154729,7 @@
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T17:49",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df6sB_iAtb3"
   },
   {
@@ -154533,18 +154737,18 @@
    "platform": "인스타그램",
    "video_id": "Df7H46sA6Si",
    "url": "https://www.instagram.com/reel/Df7H46sA6Si/",
-   "views": 217188,
+   "views": 217264,
    "views_note": null,
-   "likes": 2109,
+   "likes": 2110,
    "comments": 3,
    "saves": 1232,
-   "shares": 1341,
-   "reach": 187698,
+   "shares": 1342,
+   "reach": 187760,
    "title": "살찌고 있다는 신호",
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T21:52",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df7H46sA6Si"
   },
   {
@@ -154563,7 +154767,7 @@
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T21:53",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df7H9ccgENx"
   },
   {
@@ -154582,7 +154786,7 @@
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T21:50",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df7HsQrAsvN"
   },
   {
@@ -154590,18 +154794,18 @@
    "platform": "인스타그램",
    "video_id": "Df7HwM0g9ib",
    "url": "https://www.instagram.com/reel/Df7HwM0g9ib/",
-   "views": 215909,
+   "views": 220829,
    "views_note": null,
-   "likes": 1133,
+   "likes": 1155,
    "comments": 1,
-   "saves": 462,
-   "shares": 1733,
-   "reach": 152923,
+   "saves": 479,
+   "shares": 1781,
+   "reach": 156505,
    "title": "방귀 참으면 생기는 일",
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T21:51",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df7HwM0g9ib"
   },
   {
@@ -154609,18 +154813,18 @@
    "platform": "인스타그램",
    "video_id": "Df7IB1lAC6R",
    "url": "https://www.instagram.com/reel/Df7IB1lAC6R/",
-   "views": 335,
+   "views": 336,
    "views_note": null,
    "likes": 2,
    "comments": 0,
    "saves": 1,
    "shares": 2,
-   "reach": 255,
+   "reach": 256,
    "title": "흰머리 뽑으면 생기는 일",
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T21:53",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df7IB1lAC6R"
   },
   {
@@ -154639,7 +154843,7 @@
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T21:55",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df7IOLsAn-r"
   },
   {
@@ -154647,18 +154851,18 @@
    "platform": "인스타그램",
    "video_id": "Df7ISskAJex",
    "url": "https://www.instagram.com/reel/Df7ISskAJex/",
-   "views": 1665383,
+   "views": 1669870,
    "views_note": null,
-   "likes": 8508,
+   "likes": 8527,
    "comments": 29,
-   "saves": 4289,
-   "shares": 4441,
-   "reach": 1157643,
+   "saves": 4304,
+   "shares": 4452,
+   "reach": 1159482,
    "title": "흰머리 뽑으면 생기는 일",
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T21:55",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df7ISskAJex"
   },
   {
@@ -154677,7 +154881,7 @@
    "posted": "2026-11-19",
    "posted_at": "2026-11-19T21:58",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df7Ikn2APIC"
   },
   {
@@ -154696,7 +154900,7 @@
    "posted": "2026-11-20",
    "posted_at": "2026-11-20T14:54",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df883niAJit"
   },
   {
@@ -154704,18 +154908,18 @@
    "platform": "인스타그램",
    "video_id": "Df88zBXg_R3",
    "url": "https://www.instagram.com/reel/Df88zBXg_R3/",
-   "views": 175575,
+   "views": 176119,
    "views_note": null,
    "likes": 184,
    "comments": 0,
    "saves": 61,
    "shares": 45,
-   "reach": 147407,
+   "reach": 148069,
    "title": "코털 뽑으면 생기는 일",
    "posted": "2026-11-20",
    "posted_at": "2026-11-20T14:54",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df88zBXg_R3"
   },
   {
@@ -154734,7 +154938,7 @@
    "posted": "2026-11-20",
    "posted_at": "2026-11-20T15:03",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Df898KvgZ3m"
   },
   {
@@ -154742,18 +154946,18 @@
    "platform": "인스타그램",
    "video_id": "DfCNK6wyRw8",
    "url": "https://www.instagram.com/reel/DfCNK6wyRw8/",
-   "views": 13001,
+   "views": 13028,
    "views_note": null,
    "likes": 48,
    "comments": 7,
    "saves": 11,
-   "shares": 49,
-   "reach": 7942,
+   "shares": 50,
+   "reach": 7960,
    "title": "번따 브이로그",
    "posted": "2026-10-28",
    "posted_at": "2026-10-28T19:23",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfCNK6wyRw8"
   },
   {
@@ -154761,18 +154965,18 @@
    "platform": "인스타그램",
    "video_id": "DfCdIE7hACZ",
    "url": "https://www.instagram.com/reel/DfCdIE7hACZ/",
-   "views": 12841,
+   "views": 12861,
    "views_note": null,
    "likes": 45,
    "comments": 0,
    "saves": 8,
    "shares": 29,
-   "reach": 9283,
+   "reach": 9296,
    "title": "나이트 루틴",
    "posted": "2026-10-28",
    "posted_at": "2026-10-28T21:41",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfCdIE7hACZ"
   },
   {
@@ -154780,18 +154984,18 @@
    "platform": "인스타그램",
    "video_id": "DfEpEGghe9z",
    "url": "https://www.instagram.com/reel/DfEpEGghe9z/",
-   "views": 11798,
+   "views": 11811,
    "views_note": null,
    "likes": 37,
    "comments": 0,
    "saves": 6,
    "shares": 39,
-   "reach": 8759,
+   "reach": 8765,
    "title": "연하남 데이트 썰",
    "posted": "2026-10-29",
    "posted_at": "2026-10-29T18:04",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfEpEGghe9z"
   },
   {
@@ -154799,18 +155003,18 @@
    "platform": "인스타그램",
    "video_id": "DfHNfzLBwje",
    "url": "https://www.instagram.com/reel/DfHNfzLBwje/",
-   "views": 14169,
+   "views": 14187,
    "views_note": null,
    "likes": 26,
    "comments": 0,
    "saves": 4,
    "shares": 19,
-   "reach": 9957,
+   "reach": 9971,
    "title": "테토할배 헬스장",
    "posted": "2026-10-30",
    "posted_at": "2026-10-30T18:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfHNfzLBwje"
   },
   {
@@ -154818,18 +155022,18 @@
    "platform": "인스타그램",
    "video_id": "DfOMWAhh_TP",
    "url": "https://www.instagram.com/reel/DfOMWAhh_TP/",
-   "views": 13652,
+   "views": 13669,
    "views_note": null,
    "likes": 33,
    "comments": 1,
    "saves": 14,
    "shares": 44,
-   "reach": 10121,
+   "reach": 10123,
    "title": "L을 가져가 챌린지",
    "posted": "2026-11-02",
    "posted_at": "2026-11-02T11:05",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfOMWAhh_TP"
   },
   {
@@ -154837,7 +155041,7 @@
    "platform": "인스타그램",
    "video_id": "DfUKq3mhK1r",
    "url": "https://www.instagram.com/reel/DfUKq3mhK1r/",
-   "views": 22994,
+   "views": 23014,
    "views_note": null,
    "likes": 65,
    "comments": 4,
@@ -154848,7 +155052,7 @@
    "posted": "2026-11-04",
    "posted_at": "2026-11-04T18:46",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfUKq3mhK1r"
   },
   {
@@ -154856,7 +155060,7 @@
    "platform": "인스타그램",
    "video_id": "DfZOG09BuLM",
    "url": "https://www.instagram.com/reel/DfZOG09BuLM/",
-   "views": 32237,
+   "views": 32260,
    "views_note": null,
    "likes": 99,
    "comments": 0,
@@ -154867,7 +155071,7 @@
    "posted": "2026-11-06",
    "posted_at": "2026-11-06T17:52",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfZOG09BuLM"
   },
   {
@@ -154875,18 +155079,18 @@
    "platform": "인스타그램",
    "video_id": "DfifCG7y_5l",
    "url": "https://www.instagram.com/reel/DfifCG7y_5l/",
-   "views": 97975,
+   "views": 98430,
    "views_note": null,
-   "likes": 446,
+   "likes": 449,
    "comments": 12,
    "saves": 86,
-   "shares": 1208,
-   "reach": 73483,
+   "shares": 1209,
+   "reach": 73864,
    "title": "미자랑 엽떡 파티",
    "posted": "2026-11-10",
    "posted_at": "2026-11-10T08:14",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfifCG7y_5l"
   },
   {
@@ -154913,7 +155117,7 @@
    "platform": "인스타그램",
    "video_id": "DfmVc1hSRrE",
    "url": "https://www.instagram.com/reel/DfmVc1hSRrE/",
-   "views": 21984,
+   "views": 22010,
    "views_note": null,
    "likes": 44,
    "comments": 8,
@@ -154924,7 +155128,7 @@
    "posted": "2026-11-11",
    "posted_at": "2026-11-11T20:06",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfmVc1hSRrE"
   },
   {
@@ -154943,7 +155147,7 @@
    "posted": "2026-11-12",
    "posted_at": "2026-11-12T20:25",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Dfo8bZsNJk9"
   },
   {
@@ -154951,18 +155155,18 @@
    "platform": "인스타그램",
    "video_id": "DfosDmohYvC",
    "url": "https://www.instagram.com/reel/DfosDmohYvC/",
-   "views": 31343,
+   "views": 31368,
    "views_note": null,
    "likes": 85,
    "comments": 1,
    "saves": 13,
    "shares": 199,
-   "reach": 22368,
+   "reach": 22392,
    "title": "썸남 여친 본 썰",
    "posted": "2026-11-12",
    "posted_at": "2026-11-12T18:02",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfosDmohYvC"
   },
   {
@@ -155000,7 +155204,7 @@
    "posted": "2026-11-13",
    "posted_at": "2026-11-13T18:37",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DfrUsl3zdUa"
   },
   {
@@ -155019,7 +155223,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T11:38",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgBv_rjB9Ak"
   },
   {
@@ -155027,18 +155231,18 @@
    "platform": "인스타그램",
    "video_id": "DgBwD4cphNg",
    "url": "https://www.instagram.com/reel/DgBwD4cphNg/",
-   "views": 4106,
+   "views": 4116,
    "views_note": null,
    "likes": 10,
    "comments": 0,
    "saves": 7,
    "shares": 6,
-   "reach": 3319,
+   "reach": 3329,
    "title": "머리 안 말리고 자면 탈모 온다?",
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T11:38",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgBwD4cphNg"
   },
   {
@@ -155057,7 +155261,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T11:39",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgBwIMLnbJF"
   },
   {
@@ -155065,18 +155269,18 @@
    "platform": "인스타그램",
    "video_id": "DgCH1qcB80t",
    "url": "https://www.instagram.com/reel/DgCH1qcB80t/",
-   "views": 3614,
+   "views": 3623,
    "views_note": null,
    "likes": 10,
    "comments": 0,
    "saves": 8,
    "shares": 6,
-   "reach": 2933,
+   "reach": 2937,
    "title": "소변 참으면 방광이 늘어난다?",
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T15:06",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCH1qcB80t"
   },
   {
@@ -155095,7 +155299,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T15:07",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCH6OzFUjD"
   },
   {
@@ -155114,7 +155318,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T15:06",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCHxhmMBIs"
   },
   {
@@ -155133,7 +155337,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T15:48",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCMk4_Bacb"
   },
   {
@@ -155141,7 +155345,7 @@
    "platform": "인스타그램",
    "video_id": "DgCMptptqhg",
    "url": "https://www.instagram.com/reel/DgCMptptqhg/",
-   "views": 3190,
+   "views": 3204,
    "views_note": null,
    "likes": 8,
    "comments": 0,
@@ -155152,7 +155356,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T15:48",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCMptptqhg"
   },
   {
@@ -155171,7 +155375,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T15:49",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCMuOzDgEz"
   },
   {
@@ -155190,7 +155394,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T16:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCRZVMhjOg"
   },
   {
@@ -155209,7 +155413,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T16:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCRiWwIT3U"
   },
   {
@@ -155217,18 +155421,18 @@
    "platform": "인스타그램",
    "video_id": "DgCRo97vvab",
    "url": "https://www.instagram.com/reel/DgCRo97vvab/",
-   "views": 3356,
+   "views": 3371,
    "views_note": null,
    "likes": 11,
    "comments": 0,
    "saves": 5,
    "shares": 1,
-   "reach": 2807,
+   "reach": 2811,
    "title": "몇 시간째 앉아 있어? 종아리가 멈춰",
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T16:32",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCRo97vvab"
   },
   {
@@ -155236,7 +155440,7 @@
    "platform": "인스타그램",
    "video_id": "DgCWTATBVTL",
    "url": "https://www.instagram.com/reel/DgCWTATBVTL/",
-   "views": 7102,
+   "views": 7115,
    "views_note": null,
    "likes": 24,
    "comments": 0,
@@ -155247,7 +155451,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T17:13",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCWTATBVTL"
   },
   {
@@ -155266,7 +155470,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T17:13",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCWXekm0_F"
   },
   {
@@ -155285,7 +155489,7 @@
    "posted": "2026-11-22",
    "posted_at": "2026-11-22T17:14",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgCWeP7h-tn"
   },
   {
@@ -155304,7 +155508,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T16:39",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgE3S9XgKOR"
   },
   {
@@ -155323,7 +155527,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T16:40",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgE3ayCAItx"
   },
   {
@@ -155342,7 +155546,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T16:42",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgE3jDVgFkD"
   },
   {
@@ -155361,7 +155565,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T17:47",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgE_BcEPNxJ"
   },
   {
@@ -155380,7 +155584,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T17:50",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgE_UtfJ5dZ"
   },
   {
@@ -155399,7 +155603,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T12:35",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgEbV7SgGAX"
   },
   {
@@ -155418,7 +155622,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T12:36",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgEbb9bgK9H"
   },
   {
@@ -155437,7 +155641,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T12:36",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgEbgBUAOXO"
   },
   {
@@ -155456,7 +155660,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T14:37",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgEpV7HgMiM"
   },
   {
@@ -155475,7 +155679,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T14:40",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgEplxfACCh"
   },
   {
@@ -155494,7 +155698,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T14:41",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgEpuDmANhd"
   },
   {
@@ -155513,7 +155717,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T18:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFCVxEBJZ8"
   },
   {
@@ -155532,7 +155736,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T18:41",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFFQWrgHYx"
   },
   {
@@ -155551,7 +155755,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T18:42",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFFYVHgIV3"
   },
   {
@@ -155570,7 +155774,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T18:44",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFFgaTAKR7"
   },
   {
@@ -155589,7 +155793,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T20:40",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFS1i7gLOO"
   },
   {
@@ -155608,7 +155812,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T20:39",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFSswwA_WI"
   },
   {
@@ -155616,18 +155820,18 @@
    "platform": "인스타그램",
    "video_id": "DgFSxBdgTSq",
    "url": "https://www.instagram.com/reel/DgFSxBdgTSq/",
-   "views": 5400,
+   "views": 5417,
    "views_note": null,
    "likes": 21,
    "comments": 0,
    "saves": 8,
    "shares": 4,
-   "reach": 4227,
+   "reach": 4235,
    "title": "차에서 폰 보면 왜 울렁거릴까?",
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T20:39",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFSxBdgTSq"
   },
   {
@@ -155646,7 +155850,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T20:45",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFTbYBALoH"
   },
   {
@@ -155665,7 +155869,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T20:59",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFU_P-g9Mz"
   },
   {
@@ -155684,7 +155888,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T21:08",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFV-HfJmMf"
   },
   {
@@ -155703,7 +155907,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T21:02",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFVXOkSBt2"
   },
   {
@@ -155722,7 +155926,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T21:04",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFVncqvEbY"
   },
   {
@@ -155741,7 +155945,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T21:11",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFWXGBtmlz"
   },
   {
@@ -155760,7 +155964,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T21:23",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFXr7epPtp"
   },
   {
@@ -155779,7 +155983,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T21:26",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFYGVLgq24"
   },
   {
@@ -155787,18 +155991,18 @@
    "platform": "인스타그램",
    "video_id": "DgFYKu-AGzQ",
    "url": "https://www.instagram.com/reel/DgFYKu-AGzQ/",
-   "views": 3396,
+   "views": 3409,
    "views_note": null,
    "likes": 6,
    "comments": 0,
    "saves": 6,
    "shares": 1,
-   "reach": 2976,
+   "reach": 2980,
    "title": "물 없이 약 삼키면 일어나는 일",
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T21:27",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFYKu-AGzQ"
   },
   {
@@ -155817,7 +156021,7 @@
    "posted": "2026-11-23",
    "posted_at": "2026-11-23T21:27",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgFYO7ggDQB"
   },
   {
@@ -155836,7 +156040,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T11:15",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgG2_kpAPEh"
   },
   {
@@ -155855,7 +156059,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T11:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgG3ELkgHXF"
   },
   {
@@ -155874,7 +156078,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T11:17",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgG3MabgB07"
   },
   {
@@ -155893,7 +156097,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T12:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgG8Kb2gGmP"
   },
   {
@@ -155912,7 +156116,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T12:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgG8KkngPsz"
   },
   {
@@ -155931,7 +156135,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T12:03",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgG8dlYAIMg"
   },
   {
@@ -155950,7 +156154,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T09:41",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgGsObwtxE0"
   },
   {
@@ -155969,7 +156173,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T09:43",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgGserPghFs"
   },
   {
@@ -155988,7 +156192,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T09:46",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgGsw_cyynQ"
   },
   {
@@ -156007,7 +156211,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T20:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgH2gtYgMII"
   },
   {
@@ -156026,7 +156230,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T20:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgH2pDcgMFn"
   },
   {
@@ -156045,7 +156249,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T20:32",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgH2xP2gOTq"
   },
   {
@@ -156064,7 +156268,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T13:17",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHE6DhAFOe"
   },
   {
@@ -156083,7 +156287,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T13:15",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHEt8eAChv"
   },
   {
@@ -156102,7 +156306,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T13:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHEx79AAwc"
   },
   {
@@ -156121,7 +156325,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T14:44",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHO35VvcqD"
   },
   {
@@ -156140,7 +156344,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T14:38",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHOJZFpg9n"
   },
   {
@@ -156159,7 +156363,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T14:40",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHOXuwpUl9"
   },
   {
@@ -156178,7 +156382,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T14:41",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHOmUuJyuj"
   },
   {
@@ -156197,7 +156401,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T14:46",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHPF8rvh8b"
   },
   {
@@ -156216,7 +156420,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T15:19",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHS3xmhoe7"
   },
   {
@@ -156235,7 +156439,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T15:15",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHSfGzABfG"
   },
   {
@@ -156254,7 +156458,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T15:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHSjtlgFBj"
   },
   {
@@ -156273,7 +156477,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T15:17",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHSr8TAB8_"
   },
   {
@@ -156292,7 +156496,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T16:51",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHdY82vNaU"
   },
   {
@@ -156300,18 +156504,18 @@
    "platform": "인스타그램",
    "video_id": "DgHefnIgneq",
    "url": "https://www.instagram.com/reel/DgHefnIgneq/",
-   "views": 222510,
+   "views": 222602,
    "views_note": null,
-   "likes": 2125,
+   "likes": 2126,
    "comments": 9,
    "saves": 188,
-   "shares": 5669,
-   "reach": 157158,
+   "shares": 5671,
+   "reach": 157270,
    "title": "미자랑 소시 챌린지",
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T17:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHefnIgneq"
   },
   {
@@ -156330,7 +156534,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T17:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHgOqZAOvB"
   },
   {
@@ -156349,7 +156553,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T17:17",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHgXHSgDs1"
   },
   {
@@ -156368,7 +156572,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T18:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHo5x1AOb3"
   },
   {
@@ -156387,7 +156591,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T18:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHox0bALg-"
   },
   {
@@ -156406,7 +156610,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T18:32",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHpB3kgH_j"
   },
   {
@@ -156414,18 +156618,18 @@
    "platform": "인스타그램",
    "video_id": "DgHsMK1gSyk",
    "url": "https://www.instagram.com/reel/DgHsMK1gSyk/",
-   "views": 36348,
+   "views": 36383,
    "views_note": null,
    "likes": 235,
    "comments": 3,
    "saves": 18,
    "shares": 32,
-   "reach": 25096,
+   "reach": 25102,
    "title": "거의 60년전 리즈시절 공개합니다....☺️💗",
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T19:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgHsMK1gSyk"
   },
   {
@@ -156444,7 +156648,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T22:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgIEO3JANSE"
   },
   {
@@ -156463,7 +156667,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T22:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgIEXHegHrU"
   },
   {
@@ -156482,7 +156686,7 @@
    "posted": "2026-11-24",
    "posted_at": "2026-11-24T22:32",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgIEfpdAJrm"
   },
   {
@@ -156501,7 +156705,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJ8a_0Al_H"
   },
   {
@@ -156509,18 +156713,18 @@
    "platform": "인스타그램",
    "video_id": "DgJ8fXZg5Fm",
    "url": "https://www.instagram.com/reel/DgJ8fXZg5Fm/",
-   "views": 4072,
+   "views": 4094,
    "views_note": null,
    "likes": 15,
    "comments": 0,
    "saves": 10,
    "shares": 0,
-   "reach": 3164,
+   "reach": 3173,
    "title": "이가 누래지는 이유",
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:01",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJ8fXZg5Fm"
   },
   {
@@ -156539,7 +156743,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:02",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJ8jnsg1-b"
   },
   {
@@ -156558,7 +156762,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJ_3MKg2dH"
   },
   {
@@ -156577,7 +156781,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJ_7JMgAFp"
   },
   {
@@ -156596,7 +156800,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T11:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJb5mngfvj"
   },
   {
@@ -156615,7 +156819,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T11:10",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJbPVqh7pm"
   },
   {
@@ -156634,7 +156838,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T11:12",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJbcXnOdQ0"
   },
   {
@@ -156653,7 +156857,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T11:15",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJbxrCgkM6"
   },
   {
@@ -156672,7 +156876,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T11:17",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJcCXnAN7s"
   },
   {
@@ -156691,7 +156895,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T13:15",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJpgr0A7sX"
   },
   {
@@ -156710,7 +156914,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T13:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJpoKWg0hE"
   },
   {
@@ -156729,7 +156933,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T13:17",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgJpwCSgYNG"
   },
   {
@@ -156748,7 +156952,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:32",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKAATzgsAt"
   },
   {
@@ -156767,7 +156971,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:32",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKAFBFAqUW"
   },
   {
@@ -156786,7 +156990,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:33",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKAJ0gg95-"
   },
   {
@@ -156805,7 +157009,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T16:34",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKAOwgg0zN"
   },
   {
@@ -156813,18 +157017,18 @@
    "platform": "인스타그램",
    "video_id": "DgKDRAzgUqC",
    "url": "https://www.instagram.com/reel/DgKDRAzgUqC/",
-   "views": 664359,
+   "views": 665623,
    "views_note": null,
-   "likes": 5644,
-   "comments": 254,
-   "saves": 957,
-   "shares": 35130,
-   "reach": 470016,
+   "likes": 5660,
+   "comments": 255,
+   "saves": 960,
+   "shares": 35184,
+   "reach": 470885,
    "title": "82살 김춘자, 나이트 브이로그🩷",
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T17:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKDRAzgUqC"
   },
   {
@@ -156843,7 +157047,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T17:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKG2E-g1e-"
   },
   {
@@ -156862,7 +157066,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T17:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKGtn9gfwp"
   },
   {
@@ -156870,18 +157074,18 @@
    "platform": "인스타그램",
    "video_id": "DgKGxjfA28B",
    "url": "https://www.instagram.com/reel/DgKGxjfA28B/",
-   "views": 3735,
+   "views": 3754,
    "views_note": null,
    "likes": 13,
    "comments": 0,
    "saves": 7,
    "shares": 4,
-   "reach": 3245,
+   "reach": 3269,
    "title": "새벽까지 폰 보면 살이 안 빠지는 이유",
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T17:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKGxjfA28B"
   },
   {
@@ -156900,7 +157104,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:15",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKL1EtAIap"
   },
   {
@@ -156919,7 +157123,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:15",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKL2YjAMrR"
   },
   {
@@ -156927,18 +157131,18 @@
    "platform": "인스타그램",
    "video_id": "DgKL5v5A8Ic",
    "url": "https://www.instagram.com/reel/DgKL5v5A8Ic/",
-   "views": 4727,
+   "views": 4757,
    "views_note": null,
-   "likes": 18,
+   "likes": 19,
    "comments": 0,
    "saves": 15,
    "shares": 3,
-   "reach": 3732,
+   "reach": 3751,
    "title": "팔자주름 깊어지는 이유",
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKL5v5A8Ic"
   },
   {
@@ -156957,7 +157161,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:16",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKL93mAZd3"
   },
   {
@@ -156976,7 +157180,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:14",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKLs6NAAcX"
   },
   {
@@ -156995,7 +157199,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:15",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKLxs0Aedo"
   },
   {
@@ -157014,7 +157218,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:25",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKM-VTgc3N"
   },
   {
@@ -157033,7 +157237,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:24",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKM0wig5CE"
   },
   {
@@ -157052,7 +157256,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:24",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKM5U8g00y"
   },
   {
@@ -157060,18 +157264,18 @@
    "platform": "인스타그램",
    "video_id": "DgKMXP_A4LN",
    "url": "https://www.instagram.com/reel/DgKMXP_A4LN/",
-   "views": 26949,
+   "views": 26984,
    "views_note": null,
    "likes": 87,
    "comments": 3,
    "saves": 13,
    "shares": 147,
-   "reach": 22616,
+   "reach": 22629,
    "title": "미자랑 크리스마스 잠옷 챌린지 🎄💗",
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T18:20",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKMXP_A4LN"
   },
   {
@@ -157090,7 +157294,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T19:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKRBGNAq0t"
   },
   {
@@ -157098,18 +157302,18 @@
    "platform": "인스타그램",
    "video_id": "DgKRFLbg0LD",
    "url": "https://www.instagram.com/reel/DgKRFLbg0LD/",
-   "views": 4312,
+   "views": 4344,
    "views_note": null,
    "likes": 15,
    "comments": 0,
    "saves": 10,
    "shares": 4,
-   "reach": 3618,
+   "reach": 3630,
    "title": "머리카락 한꺼번에 빠지는 이유",
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T19:01",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKRFLbg0LD"
   },
   {
@@ -157128,7 +157332,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T19:01",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKRJatgAIH"
   },
   {
@@ -157147,7 +157351,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T20:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKbTAFAXXk"
   },
   {
@@ -157155,18 +157359,18 @@
    "platform": "인스타그램",
    "video_id": "DgKbXUtgDkh",
    "url": "https://www.instagram.com/reel/DgKbXUtgDkh/",
-   "views": 8053,
+   "views": 8081,
    "views_note": null,
    "likes": 61,
    "comments": 0,
    "saves": 24,
    "shares": 10,
-   "reach": 6724,
+   "reach": 6736,
    "title": "다크서클 진해지는 이유",
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T20:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKbXUtgDkh"
   },
   {
@@ -157185,7 +157389,7 @@
    "posted": "2026-11-25",
    "posted_at": "2026-11-25T20:31",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgKbbvJgdiA"
   },
   {
@@ -157193,18 +157397,18 @@
    "platform": "인스타그램",
    "video_id": "DgZZliKAVAE",
    "url": "https://www.instagram.com/reel/DgZZliKAVAE/",
-   "views": 188472,
+   "views": 188511,
    "views_note": null,
    "likes": 948,
    "comments": 0,
    "saves": 274,
    "shares": 122,
-   "reach": 152233,
+   "reach": 152261,
    "title": "속 편하려고 먹었는데 반대인 것",
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T16:04",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgZZliKAVAE"
   },
   {
@@ -157223,7 +157427,7 @@
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T17:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgZgEsOA82D"
   },
   {
@@ -157242,7 +157446,7 @@
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T17:05",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgZgmL3Axfs"
   },
   {
@@ -157250,18 +157454,18 @@
    "platform": "인스타그램",
    "video_id": "DgZm57iAmgJ",
    "url": "https://www.instagram.com/reel/DgZm57iAmgJ/",
-   "views": 126447,
+   "views": 126620,
    "views_note": null,
-   "likes": 630,
+   "likes": 631,
    "comments": 15,
    "saves": 44,
    "shares": 227,
-   "reach": 90414,
+   "reach": 90520,
    "title": "82살 김춘자, 헤어컨설팅 브이로그💇‍♀️🩷",
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T18:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgZm57iAmgJ"
   },
   {
@@ -157269,18 +157473,18 @@
    "platform": "인스타그램",
    "video_id": "DgZqXOuACU-",
    "url": "https://www.instagram.com/reel/DgZqXOuACU-/",
-   "views": 4686,
+   "views": 4722,
    "views_note": null,
    "likes": 22,
    "comments": 0,
    "saves": 18,
    "shares": 0,
-   "reach": 3954,
+   "reach": 3968,
    "title": "살 빠지면 지방은 어디로 갈까?",
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T18:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgZqXOuACU-"
   },
   {
@@ -157288,18 +157492,18 @@
    "platform": "인스타그램",
    "video_id": "DgZt0FKgCKW",
    "url": "https://www.instagram.com/reel/DgZt0FKgCKW/",
-   "views": 16602,
+   "views": 16638,
    "views_note": null,
    "likes": 75,
    "comments": 2,
    "saves": 4,
    "shares": 27,
-   "reach": 13698,
+   "reach": 13707,
    "title": "82살 김춘자, 미자랑 리틀댄스 챌린지🩷",
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T19:01",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgZt0FKgCKW"
   },
   {
@@ -157318,7 +157522,7 @@
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T19:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgZtv-RAiwm"
   },
   {
@@ -157337,7 +157541,7 @@
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T19:05",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgZuVqoALQf"
   },
   {
@@ -157345,18 +157549,18 @@
    "platform": "인스타그램",
    "video_id": "DgaCrMkgHGW",
    "url": "https://www.instagram.com/reel/DgaCrMkgHGW/",
-   "views": 17837,
+   "views": 17882,
    "views_note": null,
-   "likes": 67,
+   "likes": 68,
    "comments": 2,
-   "saves": 36,
+   "saves": 37,
    "shares": 35,
-   "reach": 15788,
+   "reach": 15826,
    "title": "손톱 뜯으면 누가 좋아할까?",
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T22:03",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgaCrMkgHGW"
   },
   {
@@ -157375,7 +157579,7 @@
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T22:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgaF1WwAc53"
   },
   {
@@ -157394,7 +157598,7 @@
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T22:35",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgaGXHdARj-"
   },
   {
@@ -157402,18 +157606,18 @@
    "platform": "인스타그램",
    "video_id": "Dge2cVZg7eX",
    "url": "https://www.instagram.com/reel/Dge2cVZg7eX/",
-   "views": 7429,
+   "views": 7464,
    "views_note": null,
    "likes": 50,
    "comments": 0,
    "saves": 10,
    "shares": 2,
-   "reach": 6742,
+   "reach": 6771,
    "title": "뼈에 좋은 음식 고르는 법",
    "posted": "2026-12-03",
    "posted_at": "2026-12-03T18:52",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Dge2cVZg7eX"
   },
   {
@@ -157432,7 +157636,7 @@
    "posted": "2026-12-03",
    "posted_at": "2026-12-03T18:53",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Dge2kZPAR93"
   },
   {
@@ -157451,7 +157655,7 @@
    "posted": "2026-12-03",
    "posted_at": "2026-12-03T18:54",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:Dge2oiggTI-"
   },
   {
@@ -157459,18 +157663,18 @@
    "platform": "인스타그램",
    "video_id": "DgeNjjTgrgI",
    "url": "https://www.instagram.com/reel/DgeNjjTgrgI/",
-   "views": 3752,
+   "views": 3776,
    "views_note": null,
    "likes": 8,
    "comments": 0,
    "saves": 7,
    "shares": 1,
-   "reach": 3320,
+   "reach": 3341,
    "title": "간에 지방 끼게 하는 음료",
    "posted": "2026-12-03",
    "posted_at": "2026-12-03T12:55",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgeNjjTgrgI"
   },
   {
@@ -157489,7 +157693,7 @@
    "posted": "2026-12-03",
    "posted_at": "2026-12-03T13:30",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgeRkkfANGX"
   },
   {
@@ -157508,7 +157712,7 @@
    "posted": "2026-12-03",
    "posted_at": "2026-12-03T13:35",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgeSKDDgJ_d"
   },
   {
@@ -157516,18 +157720,18 @@
    "platform": "인스타그램",
    "video_id": "DgeytJxAqib",
    "url": "https://www.instagram.com/reel/DgeytJxAqib/",
-   "views": 736450,
+   "views": 736702,
    "views_note": null,
    "likes": 3313,
    "comments": 81,
    "saves": 420,
    "shares": 10297,
-   "reach": 549327,
+   "reach": 550010,
    "title": "클럽 밤샌 다음날 국룰",
    "posted": "2026-12-03",
    "posted_at": "2026-12-03T18:20",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DgeytJxAqib"
   },
   {
@@ -157535,18 +157739,18 @@
    "platform": "인스타그램",
    "video_id": "DghAU-HgO3Y",
    "url": "https://www.instagram.com/reel/DghAU-HgO3Y/",
-   "views": 4522,
+   "views": 4552,
    "views_note": null,
    "likes": 18,
    "comments": 0,
    "saves": 14,
    "shares": 4,
-   "reach": 4032,
+   "reach": 4046,
    "title": "혈관 기름 줄이는 음식 5가지",
    "posted": "2026-12-04",
    "posted_at": "2026-12-04T14:57",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DghAU-HgO3Y"
   },
   {
@@ -157565,7 +157769,7 @@
    "posted": "2026-12-04",
    "posted_at": "2026-12-04T14:58",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DghAc8pA4mE"
   },
   {
@@ -157584,7 +157788,7 @@
    "posted": "2026-12-04",
    "posted_at": "2026-12-04T14:59",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DghAhhgAbOi"
   },
   {
@@ -157592,18 +157796,18 @@
    "platform": "인스타그램",
    "video_id": "DghVRbMgK9a",
    "url": "https://www.instagram.com/reel/DghVRbMgK9a/",
-   "views": 21789,
+   "views": 21831,
    "views_note": null,
    "likes": 118,
    "comments": 1,
    "saves": 16,
-   "shares": 228,
-   "reach": 16549,
+   "shares": 229,
+   "reach": 16596,
    "title": "82살 김춘자, 로테이션 소개팅 다녀옴🩷",
    "posted": "2026-12-04",
    "posted_at": "2026-12-04T18:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DghVRbMgK9a"
   },
   {
@@ -157611,18 +157815,18 @@
    "platform": "인스타그램",
    "video_id": "DhAOjBQgln1",
    "url": "https://www.instagram.com/reel/DhAOjBQgln1/",
-   "views": 1008,
+   "views": 1160,
    "views_note": null,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "reach": 875,
+   "reach": 1090,
    "title": "만 보 걸으면 잘생겨진다길래 일주일 걸어봤습니다.",
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T17:58",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DhAOjBQgln1"
   },
   {
@@ -157649,18 +157853,18 @@
    "platform": "인스타그램",
    "video_id": "DhAS18Egm6M",
    "url": "https://www.instagram.com/reel/DhAS18Egm6M/",
-   "views": 1688,
+   "views": 1701,
    "views_note": null,
    "likes": 2,
    "comments": 0,
    "saves": 1,
    "shares": 10,
-   "reach": 1456,
+   "reach": 1476,
    "title": "일주일 걸었더니 이렇게 됐어요. 월요일엔 아무도 안 봤거든요.",
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T18:35",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DhAS18Egm6M"
   },
   {
@@ -157736,7 +157940,7 @@
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T19:52",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DhAbpqugkUj"
   },
   {
@@ -157812,7 +158016,7 @@
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T20:40",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DhAhGkSgHa0"
   },
   {
@@ -157831,7 +158035,7 @@
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T20:55",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DhAi3NVAYQv"
   },
   {
@@ -157888,7 +158092,7 @@
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T20:57",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DhAjBcagZVW"
   },
   {
@@ -157945,7 +158149,7 @@
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T21:00",
    "date": "2026-12-17",
-   "collected_at": "2026-12-17 09:05:02",
+   "collected_at": "2026-12-17 15:13:57",
    "video_key": "인스타그램:DhAja5MgGgp"
   },
   {
