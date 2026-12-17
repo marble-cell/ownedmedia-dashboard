@@ -666,6 +666,38 @@
   },
   {
    "date": "2026-12-08",
+   "character": "1분 몸 공부 일본",
+   "media_source": "Social_vari_ippun_karada",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "character": "1분 몸 공부 한국",
+   "media_source": "Social_vari_ilbun_mom",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "character": "건강 한입 일본",
+   "media_source": "Social_vari_karada_memo",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "character": "건강 한입 한국",
+   "media_source": "Social_vari_haru_hanip",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
    "character": "건강봇",
    "media_source": "Social_ahealth_bot",
    "channel": "인스타그램",
@@ -697,6 +729,46 @@
    "installs": 0
   },
   {
+   "date": "2026-12-08",
+   "character": "매일 조금 건강 일본",
+   "media_source": "Social_vari_choi_kenko",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "character": "몸 신호 일본",
+   "media_source": "Social_vari_karada_no_sign",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "character": "몸 신호 한국",
+   "media_source": "Social_vari_mom_signal",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "character": "잠 일본",
+   "media_source": "Social_vari_nemuri_lab",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-08",
+   "character": "잠 한국",
+   "media_source": "Social_vari_jamjal_house",
+   "channel": "유튜브",
+   "clicks": 2,
+   "installs": 0
+  },
+  {
    "date": "2026-12-09",
    "character": "김춘자",
    "media_source": "Social_chunja",
@@ -718,6 +790,14 @@
    "media_source": "Social_bonetalk",
    "channel": "인스타그램",
    "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-10",
+   "character": "가볍게 하루 한국",
+   "media_source": "Social_vari_oneuldo_gabyeopge",
+   "channel": "유튜브",
+   "clicks": 2,
    "installs": 0
   },
   {
@@ -842,6 +922,30 @@
   },
   {
    "date": "2026-12-16",
+   "character": "1분 몸 공부 한국",
+   "media_source": "Social_vari_ilbun_mom",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "character": "가볍게 하루 한국",
+   "media_source": "Social_vari_oneuldo_gabyeopge",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "character": "건강 한입 한국",
+   "media_source": "Social_vari_haru_hanip",
+   "channel": "유튜브",
+   "clicks": 6,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-16",
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "인스타그램",
@@ -906,6 +1010,14 @@
   },
   {
    "date": "2026-12-16",
+   "character": "몸 신호 한국",
+   "media_source": "Social_vari_mom_signal",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-16",
    "character": "뼈톡",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
@@ -921,11 +1033,83 @@
    "installs": 0
   },
   {
+   "date": "2026-12-16",
+   "character": "잠 한국",
+   "media_source": "Social_vari_jamjal_house",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "1분 몸 공부 일본",
+   "media_source": "Social_vari_ippun_karada",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "1분 몸 공부 한국",
+   "media_source": "Social_vari_ilbun_mom",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "가볍게 하루 대만",
+   "media_source": "Social_vari_xiao_richang",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "가볍게 하루 일본",
+   "media_source": "Social_vari_yurukenko_biyori",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "가볍게 하루 한국",
+   "media_source": "Social_vari_oneuldo_gabyeopge",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "건강 한입 대만",
+   "media_source": "Social_vari_health_bite_daily",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "건강 한입 일본",
+   "media_source": "Social_vari_karada_memo",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "건강 한입 한국",
+   "media_source": "Social_vari_haru_hanip",
+   "channel": "유튜브",
+   "clicks": 6,
+   "installs": 0
+  },
+  {
    "date": "2026-12-17",
    "character": "김춘자",
    "media_source": "Social_chunja",
    "channel": "인스타그램",
-   "clicks": 1,
+   "clicks": 4,
    "installs": 0
   },
   {
@@ -946,6 +1130,14 @@
   },
   {
    "date": "2026-12-17",
+   "character": "냉미남",
+   "media_source": "Social_ahealth_lover",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
    "character": "뇌해설",
    "media_source": "Social_pretty_health",
    "channel": "유튜브",
@@ -954,10 +1146,106 @@
   },
   {
    "date": "2026-12-17",
+   "character": "뇌해설",
+   "media_source": "Social_pretty_health",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "매일 조금 건강 대만",
+   "media_source": "Social_vari_yangsheng_yixia",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "매일 조금 건강 일본",
+   "media_source": "Social_vari_choi_kenko",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "몸 신호 대만",
+   "media_source": "Social_vari_body_xinhao",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "몸 신호 일본",
+   "media_source": "Social_vari_karada_no_sign",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "몸 신호 한국",
+   "media_source": "Social_vari_mom_signal",
+   "channel": "유튜브",
+   "clicks": 6,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
    "character": "뼈톡",
    "media_source": "Social_bonetalk",
    "channel": "유튜브",
    "clicks": 12,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "뼈톡",
+   "media_source": "Social_bonetalk",
+   "channel": "인스타그램",
+   "clicks": 1,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "잠 대만",
+   "media_source": "Social_vari_haohao_sleep",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "잠 일본",
+   "media_source": "Social_vari_nemuri_lab",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "잠 한국",
+   "media_source": "Social_vari_jamjal_house",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "장 노트 대만",
+   "media_source": "Social_vari_chang_note",
+   "channel": "유튜브",
+   "clicks": 4,
+   "installs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "character": "장 노트 일본",
+   "media_source": "Social_vari_chokatsu_note",
+   "channel": "유튜브",
+   "clicks": 4,
    "installs": 0
   }
  ]
