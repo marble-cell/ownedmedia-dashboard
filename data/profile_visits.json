@@ -3296,10 +3296,19 @@
   },
   {
    "date": "2026-12-18",
+   "character": "몸 신호 일본",
+   "platform": "인스타그램",
+   "daily": null,
+   "total": 1,
+   "link_taps": 0,
+   "source": "Graph API insights 10/28~"
+  },
+  {
+   "date": "2026-12-18",
    "character": "김춘자",
    "platform": "인스타그램",
    "daily": null,
-   "total": 42865,
+   "total": 43048,
    "link_taps": 391,
    "source": "Graph API insights 10/28~"
   },
@@ -3326,8 +3335,8 @@
    "character": "건강봇 일본",
    "platform": "인스타그램",
    "daily": null,
-   "total": 16988,
-   "link_taps": 38,
+   "total": 17043,
+   "link_taps": 40,
    "source": "Graph API insights 10/28~"
   },
   {
@@ -3477,15 +3486,6 @@
   {
    "date": "2026-12-18",
    "character": "1분 몸 공부 일본",
-   "platform": "인스타그램",
-   "daily": null,
-   "total": 1,
-   "link_taps": 0,
-   "source": "Graph API insights 10/28~"
-  },
-  {
-   "date": "2026-12-18",
-   "character": "몸 신호 일본",
    "platform": "인스타그램",
    "daily": null,
    "total": 1,
